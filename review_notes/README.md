@@ -42,3 +42,4 @@ Delete a notes file once its flags are cleared, or keep it as a record.
 * [woman-caught-adultery-law-of-moses](woman-caught-adultery-law-of-moses.notes.md) (essay: `content/woman-caught-adultery-law-of-moses.md`)
 * [you-did-not-come-to-worship-henry-beecher](you-did-not-come-to-worship-henry-beecher.notes.md) (essay: `content/you-did-not-come-to-worship-henry-beecher.md`)
 * [romans-3-31-faith-and-the-law](romans-3-31-faith-and-the-law.notes.md) (essay: `content/romans-3-31-faith-and-the-law.md`)
+* [why-israel-could-not-walk-around-jericho](why-israel-could-not-walk-around-jericho.notes.md) (essay: `content/why-israel-could-not-walk-around-jericho.md`)
