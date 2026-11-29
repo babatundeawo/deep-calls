@@ -116,7 +116,7 @@
         name,
         comment: body,
         essay: window.location.href.split("#")[0],
-        approve: `https://console.firebase.google.com/project/${project}/firestore`,
+        approve: new URL("../moderate.html", window.location.href).href,
       }).catch(() => {});
     } catch {
       if (DC.toast) DC.toast("Your comment could not be posted. Please try again.");

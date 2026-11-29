@@ -2,9 +2,14 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     // Anyone may submit a comment (always unapproved) and read approved ones.
-    // Approving and deleting happen in the Firebase console, which bypasses these rules.
+    // Only the owner can read waiting comments, approve, hide or delete them.
+    // Replace PASTE_YOUR_USER_UID (Authentication > Users > User UID) before publishing.
+    function isOwner() {
+      return request.auth != null && request.auth.uid == 'PASTE_YOUR_USER_UID';
+    }
+
     match /comments/{id} {
-      allow read: if resource.data.approved == true;
+      allow read: if resource.data.approved == true || isOwner();
       allow create: if request.resource.data.keys().hasOnly(['slug', 'name', 'body', 'approved', 'createdAt'])
         && request.resource.data.keys().hasAll(['slug', 'name', 'body', 'approved', 'createdAt'])
         && request.resource.data.slug is string
@@ -15,7 +20,10 @@ service cloud.firestore {
         && request.resource.data.body.size() >= 2 && request.resource.data.body.size() <= 2000
         && request.resource.data.approved == false
         && request.resource.data.createdAt == request.time;
-      allow update, delete: if false;
+      allow update: if isOwner()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['approved'])
+        && request.resource.data.approved is bool;
+      allow delete: if isOwner();
     }
   }
 }

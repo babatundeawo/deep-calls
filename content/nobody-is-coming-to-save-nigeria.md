@@ -2,7 +2,7 @@
 title: Nobody Is Coming to Save You
 subtitle: Why the wall in front of us is ours to rebuild
 category: Church & Culture
-topics: Nigeria, Church, Calling
+topics: Nigeria, Church, Calling, Leadership, Hope
 verse: And they said, Let us rise up and build.
 verse_ref: Nehemiah 2:18 (KJV)
 summary: Nigeria keeps waiting for a leader or an election to end the waiting, while Scripture asks a people, and the church among them, to rebuild the wall in front of them.

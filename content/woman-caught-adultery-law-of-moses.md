@@ -2,7 +2,7 @@
 title: The Stone He Could Have Thrown
 subtitle: John 8, the law of Moses and the one person who qualified
 category: Grace & Identity
-topics: Forgiveness, Justice
+topics: Forgiveness, Justice, Grace, Scripture, The cross
 verse: Let him who is without sin among you be the first to throw a stone at her.
 verse_ref: John 8:7 (ESV)
 summary: A crowd quotes Moses against a woman in John 8. The manuscripts, the law and the cross show why only one person there could carry out the sentence.

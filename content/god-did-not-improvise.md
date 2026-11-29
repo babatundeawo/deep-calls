@@ -2,7 +2,7 @@
 title: God Did Not Improvise
 subtitle: The Lamb slain before the world began, and what four traditions make of it
 category: Hard Questions
-topics: Suffering, The cross, Assurance
+topics: Suffering, The cross, Assurance, Providence, Doubt, Salvation
 verse: even as he chose us in him before the foundation of the world, that we should be holy and blameless before him.
 verse_ref: Ephesians 1:4 (ESV)
 summary: The cross was in God's purpose before Eden. Reformed, Arminian, Molinist and open theist thinkers explain how, and what it means for suffering and doubt.

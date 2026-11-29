@@ -2,7 +2,7 @@
 title: Satan Was Never Playing the Same Game
 subtitle: What the devil misread about the cross, from Eden to Good Friday and into the Nigerian church's war talk
 category: Spiritual Warfare
-topics: The cross, Jesus
+topics: The cross, Jesus, Spiritual warfare, Prayer, Providence
 verse: None of the rulers of this age understood this, for if they had, they would not have crucified the Lord of glory.
 verse_ref: 1 Corinthians 2:8 (ESV)
 summary: Paul says the rulers behind the cross missed what it was. Follow that failure from Eden to Good Friday and see what it means for believers at war.

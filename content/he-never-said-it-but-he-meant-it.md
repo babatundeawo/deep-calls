@@ -2,7 +2,7 @@
 title: He Never Said It But He Meant It
 subtitle: Jesus never spoke those exact words, and what he did say and do is harder to dismiss
 category: Hard Questions
-topics: Jesus, Scripture
+topics: Jesus, Scripture, Apologetics, Other faiths, Doubt
 verse: Whoever has seen me has seen the Father.
 verse_ref: John 14:9 (ESV)
 summary: The Gospels never record "I am God, worship me", a poor test of his claim. What Jesus said, accepted and did points to divine identity.

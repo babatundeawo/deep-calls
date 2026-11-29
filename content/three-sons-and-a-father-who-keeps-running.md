@@ -3,7 +3,7 @@ title: Three Sons and a Father Who Keeps Running
 subtitle: Luke 15 as the story of a father, two lost sons, and a brother who goes out
 summary: Luke 15 shows a father who runs to both sons, an elder brother left standing outside, and an empty place for the brother who goes looking, which Jesus fills.
 category: Grace & Identity
-topics: Forgiveness, Jesus, Family
+topics: Forgiveness, Jesus, Family, Grace, Evangelism
 verse: And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.
 verse_ref: Luke 15:20 (KJV)
 featured: 4

@@ -39,7 +39,7 @@ CSP = "; ".join(
         "style-src 'self'",
         "img-src 'self' data:",
         "font-src 'self'",
-        "connect-src 'self' https://formsubmit.co https://firestore.googleapis.com",
+        "connect-src 'self' https://formsubmit.co https://firestore.googleapis.com https://identitytoolkit.googleapis.com",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto: https://formsubmit.co",
@@ -728,6 +728,64 @@ def build_contact(site: Site) -> str:
         body=body,
         icon=icon,
         scripts=["contact"],
+    )
+
+
+# ---------------------------------------------------------------------------
+# Comment moderation (private: not linked or indexed; firestore.rules guard the data)
+# ---------------------------------------------------------------------------
+
+def comments_config(site: Site) -> tuple[str, str]:
+    cfg = site.cfg.get("comments") or {}
+    return cfg.get("firebase_project_id", "").strip(), cfg.get("firebase_api_key", "").strip()
+
+
+def build_moderate(site: Site) -> str:
+    icon = IconSet()
+    project, key = comments_config(site)
+    titles = ld_json({e.slug: e.title for e in site.essays})
+    body = f"""
+<div class="container--narrow page-hero">
+  <p class="eyebrow">Owner only</p>
+  <h1>Moderate comments</h1>
+</div>
+<section class="container--narrow moderate" data-moderate data-project="{esc(project)}" data-key="{esc(key)}">
+  <noscript><p>This page needs JavaScript.</p></noscript>
+  <form data-login data-js-only>
+    <div class="field">
+      <label for="m-email">Email</label>
+      <input class="control" id="m-email" name="email" type="email" autocomplete="username" required>
+    </div>
+    <div class="field">
+      <label for="m-password">Password</label>
+      <input class="control" id="m-password" name="password" type="password" autocomplete="current-password" required>
+    </div>
+    <button type="submit" class="btn">Sign in</button>
+  </form>
+  <p class="comments__status" data-status role="status"></p>
+  <div data-panel hidden>
+    <div class="moderate__bar">
+      <button type="button" class="chip" data-view="pending" aria-pressed="true">Waiting</button>
+      <button type="button" class="chip" data-view="published" aria-pressed="false">Published</button>
+      <button type="button" class="btn btn--outline btn--sm" data-refresh>Refresh</button>
+      <button type="button" class="btn btn--outline btn--sm" data-signout>Sign out</button>
+    </div>
+    <ol class="comments__list" data-list></ol>
+  </div>
+  <script type="application/json" data-titles>{titles}</script>
+</section>
+"""
+    return page(
+        site,
+        title="Moderate comments",
+        description="Private page where the author approves or deletes reader comments on Deep Calls.",
+        path="moderate.html",
+        rp="",
+        current=None,
+        body=body,
+        icon=icon,
+        scripts=["moderate"],
+        noindex=True,
     )
 
 

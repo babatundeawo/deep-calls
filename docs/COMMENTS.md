@@ -20,4 +20,13 @@ The web API key is meant to be public; the rules are what protect the data. Do n
 
 ### Approving comments
 
-You get an email for each new comment (after FormSubmit is activated). In the Firebase console open **Firestore Database → comments**, pick the document, and change `approved` from `false` to `true`. Delete the document to reject it.
+Moderate at `moderate.html` on the live site (for example <https://babatundeawo.github.io/deep-calls/moderate.html>). Bookmark it: it is not linked from anywhere. Each new comment email links to it.
+
+**One-time setup**
+
+1. Firebase console, **Authentication → Get started → Sign-in method**, enable **Email/Password**.
+2. **Authentication → Users → Add user**: your email and a strong password.
+3. Copy that user's **User UID**.
+4. **Firestore Database → Rules**: paste [`firestore.rules`](../firestore.rules), replace `PASTE_YOUR_USER_UID` with the UID, and **Publish**.
+
+Sign in, then use **Approve**, **Hide** or **Delete**. Reloading the page signs you out, and a sign-in lasts about an hour.

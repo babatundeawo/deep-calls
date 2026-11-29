@@ -2,7 +2,7 @@
 title: Look or See
 subtitle: What the eye receives and what the heart understands
 category: Church & Culture
-topics: Faith, Doubt
+topics: Faith, Doubt, Prayer, Apologetics
 verse: Open my eyes, that I may behold wondrous things out of your law.
 verse_ref: Psalm 119:18 (ESV)
 summary: Two people can look at the same hill, scan or slide and see different realities, and Scripture says the difference is a sight only God can give.

@@ -2,7 +2,7 @@
 title: Two Rooms, One Shepherd
 subtitle: Can a believer lose salvation
 category: Hard Questions
-topics: Salvation, Assurance, Denominations
+topics: Salvation, Assurance, Denominations, Grace, Holy Spirit
 verse: "I give them eternal life, and they will never perish, and no one will snatch them out of my hand."
 verse_ref: John 10:28 (ESV)
 summary: Reformed, Arminian, Catholic, Orthodox, Lutheran and Pentecostal answers on losing salvation, each stated fairly and tested against the warning and promise passages.

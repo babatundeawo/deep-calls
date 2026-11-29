@@ -2,7 +2,7 @@
 title: The Atheist Who Shouted Jesus
 subtitle: A burst tyre on the Lagos to Ibadan road and the hope we owe a doubter
 category: Hard Questions
-topics: Doubt, Prayer, Nigeria
+topics: Doubt, Prayer, Nigeria, Apologetics, Evangelism
 verse: But in your hearts revere Christ as Lord. Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect
 verse_ref: 1 Peter 3:15 (NIV)
 summary: A bus scene on the Lagos to Ibadan road tests what a reflex cry of Jesus proves, what the evidence says, and the hope we owe a doubter.

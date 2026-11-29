@@ -70,7 +70,7 @@ class Page(HTMLParser):
         if tag == "script" and a.get("type") == "application/ld+json":
             self._in_ld = True
             self._ld_buf = ""
-        elif tag == "script" and "src" not in a:
+        elif tag == "script" and "src" not in a and a.get("type") != "application/json":
             self._in_inline = True
             self._inline_buf = ""
         if tag == "a" and a.get("target") == "_blank" and "noopener" not in a.get("rel", ""):
@@ -151,7 +151,7 @@ def main() -> int:
             warnings.append(f"{rel}: meta description is {len(desc)} characters (search results cut it near 160)")
         elif len(desc) < 50:
             warnings.append(f"{rel}: meta description is short ({len(desc)} characters)")
-        if rel.name != "404.html" and not p.canonical:
+        if rel.name not in ("404.html", "moderate.html") and not p.canonical:
             errors.append(f"{rel}: missing canonical link")
         if not p.csp:
             errors.append(f"{rel}: missing Content-Security-Policy")

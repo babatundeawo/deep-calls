@@ -2,7 +2,7 @@
 title: The God Who Draws in Curves
 subtitle: What a seventeenth century puzzle says about delay, detour and providence
 category: Sovereignty
-topics: Providence, Waiting, Suffering
+topics: Providence, Waiting, Suffering, Hope, Nigeria
 verse: Your way was through the sea, your path through the great waters; yet your footprints were unseen.
 verse_ref: Psalm 77:19 (ESV)
 featured: 1

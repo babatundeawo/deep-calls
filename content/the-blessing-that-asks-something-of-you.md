@@ -2,7 +2,7 @@
 title: The Blessing That Asks Something of You
 subtitle: Proverbs 10:22 and what the gift of God expects from us
 category: Grace & Identity
-topics: Money, Wisdom
+topics: Money, Wisdom, Prosperity teaching, Scripture
 verse: The blessing of the LORD, it maketh rich, and he addeth no sorrow with it.
 verse_ref: Proverbs 10:22 (KJV)
 summary: Proverbs 10:22 says God is the source of wealth and that his gift comes clean, and the whole Bible asks the receiver for honesty, generosity and a mind that reads.
