@@ -169,25 +169,27 @@
     signOut();
   };
 
-  // The rules let only the owner read waiting comments, so this query doubles as the admin check.
-  const pendingComments = async () => {
+  // The rules let only the owner read these, so the query doubles as the admin check.
+  const waiting = async (collectionId, field) => {
     const headers = await authed();
     try {
       const rows = await call(`${api}:runQuery`, json({
         structuredQuery: {
-          from: [{ collectionId: "comments" }],
-          where: { fieldFilter: { field: { fieldPath: "approved" }, op: "EQUAL", value: { booleanValue: false } } },
+          from: [{ collectionId }],
+          where: { fieldFilter: { field: { fieldPath: field }, op: "EQUAL", value: { booleanValue: false } } },
           limit: 300,
         },
       }, headers));
       return rows.filter((r) => r.document).length;
     } catch (error) {
-      if (error.status === 403) return null; // not the admin
+      if (error.status === 403) return null; // not the admin, or rules not yet published
       throw error;
     }
   };
+  const pendingComments = () => waiting("comments", "approved");
+  const newMessages = () => waiting("messages", "handled");
 
-  DC.account = { user, token, signIn, signUp, signOut, reset, deleteAccount, listEssays, getEssay, saveEssay, syncShelf, pendingComments };
+  DC.account = { user, token, signIn, signUp, signOut, reset, deleteAccount, listEssays, getEssay, saveEssay, syncShelf, pendingComments, newMessages };
 
   if (DC.shelf) {
     DC.shelf.onToggle((slug, on) => {

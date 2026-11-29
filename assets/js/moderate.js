@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Comment moderation (owner only)
-   Uses the site sign-in (auth.js) to manage comments in Firestore.
+   Admin inbox: comments and contact messages (owner only)
+   Uses the site sign-in (auth.js) to manage both in Firestore.
    firestore.rules decide who may do this; this page only asks.
    ========================================================================== */
 (() => {
@@ -19,7 +19,14 @@
   const list = box.querySelector("[data-list]");
   const status = box.querySelector("[data-status]");
   const views = Array.from(box.querySelectorAll("[data-view]"));
-  let view = "pending";
+  // Each view is one collection filtered on one true/false field.
+  const VIEWS = {
+    pending: { from: "comments", field: "approved", value: false, empty: "No comments waiting." },
+    published: { from: "comments", field: "approved", value: true, empty: "No published comments yet." },
+    new: { from: "messages", field: "handled", value: false, empty: "No new messages." },
+    done: { from: "messages", field: "handled", value: true, empty: "No handled messages yet." },
+  };
+  let view = location.hash.slice(1) in VIEWS ? location.hash.slice(1) : "pending";
   let request = 0;
 
   const post = async (url, body) => {
@@ -65,24 +72,29 @@
     }
   };
 
-  const setApproved = (name, approved) => ({
-    update: { name, fields: { approved: { booleanValue: approved } } },
-    updateMask: { fieldPaths: ["approved"] },
+  const setFlag = (name, field, value) => ({
+    update: { name, fields: { [field]: { booleanValue: value } } },
+    updateMask: { fieldPaths: [field] },
     currentDocument: { exists: true },
   });
 
   const render = (doc) => {
     const text = (field) => (doc.fields[field] && doc.fields[field].stringValue) || "";
     const created = doc.fields.createdAt && doc.fields.createdAt.timestampValue;
+    const isMessage = VIEWS[view].from === "messages";
     const item = el("li", "comment");
     const head = el("p", "comment__head");
     head.append(el("strong", "", text("name")));
     if (created) head.append(el("time", "", new Date(created).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })));
 
-    const where = el("p", "moderate__essay", "On ");
-    const link = el("a", "", titles[text("slug")] || text("slug"));
-    link.href = `writeups/${encodeURIComponent(text("slug"))}.html`;
-    where.append(link);
+    const about = el("p", "moderate__essay");
+    if (isMessage) {
+      about.textContent = `${text("topic")} · ${text("email")}`;
+    } else {
+      const link = el("a", "", titles[text("slug")] || text("slug"));
+      link.href = `writeups/${encodeURIComponent(text("slug"))}.html`;
+      about.append("On ", link);
+    }
 
     const actions = el("div", "moderate__actions");
     const button = (label, className, onClick) => {
@@ -91,25 +103,39 @@
       b.addEventListener("click", onClick);
       actions.append(b);
     };
-    if (view === "pending") button("Approve", "", () => act(item, setApproved(doc.name, true), "Comment published"));
-    else button("Hide", "", () => act(item, setApproved(doc.name, false), "Moved back to waiting"));
+    if (isMessage) {
+      const reply = el("a", "btn btn--sm", "Reply");
+      // Both parts are encoded, so a crafted address cannot add recipients or headers.
+      const subject = "Re: " + text("topic") + " (Deep Calls)";
+      reply.href = "mailto:" + encodeURIComponent(text("email")) + "?subject=" + encodeURIComponent(subject);
+      actions.append(reply);
+      if (view === "new") button("Mark handled", "btn--outline", () => act(item, setFlag(doc.name, "handled", true), "Moved to handled"));
+      else button("Reopen", "btn--outline", () => act(item, setFlag(doc.name, "handled", false), "Moved back to new"));
+    } else if (view === "pending") {
+      button("Approve", "", () => act(item, setFlag(doc.name, "approved", true), "Comment published"));
+    } else {
+      button("Hide", "", () => act(item, setFlag(doc.name, "approved", false), "Moved back to waiting"));
+    }
+    const kind = isMessage ? "message" : "comment";
     button("Delete", "btn--outline", () => {
-      if (window.confirm("Delete this comment for good?")) act(item, { delete: doc.name }, "Comment deleted");
+      if (window.confirm(`Delete this ${kind} for good?`)) act(item, { delete: doc.name }, `Deleted the ${kind}`);
     });
 
-    item.append(head, where, el("p", "comment__body", text("body")), actions);
+    item.append(head, about, el("p", "comment__body", text(isMessage ? "message" : "body")), actions);
     return item;
   };
 
   const load = async () => {
     const mine = ++request;
+    const current = VIEWS[view];
+    views.forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.view === view)));
     list.replaceChildren();
     status.textContent = "Loading…";
     try {
       const rows = await post(`${api}:runQuery?key=${encodeURIComponent(key)}`, {
         structuredQuery: {
-          from: [{ collectionId: "comments" }],
-          where: { fieldFilter: { field: { fieldPath: "approved" }, op: "EQUAL", value: { booleanValue: view === "published" } } },
+          from: [{ collectionId: current.from }],
+          where: { fieldFilter: { field: { fieldPath: current.field }, op: "EQUAL", value: { booleanValue: current.value } } },
           limit: 300,
         },
       });
@@ -117,15 +143,14 @@
       const time = (d) => (d.fields.createdAt && d.fields.createdAt.timestampValue) || "";
       const docs = rows.filter((r) => r.document).map((r) => r.document).sort((a, b) => time(b).localeCompare(time(a)));
       list.replaceChildren(...docs.map(render));
-      status.textContent = docs.length ? "" : view === "pending" ? "No comments waiting." : "No published comments yet.";
+      status.textContent = docs.length ? "" : current.empty;
     } catch (error) {
-      if (mine === request) explain(error, "Comments could not be loaded.");
+      if (mine === request) explain(error, "This list could not be loaded.");
     }
   };
 
   views.forEach((chip) => chip.addEventListener("click", () => {
     view = chip.dataset.view;
-    views.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
     load();
   }));
   box.querySelector("[data-refresh]").addEventListener("click", load);

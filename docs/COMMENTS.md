@@ -2,7 +2,7 @@
 
 ## Contact form
 
-Messages are emailed to the address in `site.config.json` by [FormSubmit](https://formsubmit.co).
+Messages are saved to the admin inbox (`moderate.html`) and also emailed to the address in `site.config.json` by [FormSubmit](https://formsubmit.co). Reply opens your own mail app.
 
 **Activate it once:** after the site is published, send a test message from the contact page. FormSubmit emails you a confirmation link (check spam). Click it. Until then the page tells readers the message could not be sent and offers their mail app instead.
 
@@ -20,7 +20,7 @@ The web API key is meant to be public; the rules are what protect the data. Do n
 
 ### Approving comments
 
-Moderate at `moderate.html` on the live site (for example <https://babatundeawo.github.io/deep-calls/moderate.html>). Bookmark it: it is not linked from anywhere. Each new comment email links to it.
+Moderate comments and read contact messages at `moderate.html` on the live site (for example <https://babatundeawo.github.io/deep-calls/moderate.html>). Bookmark it; your account page also links to it and shows what is waiting. Comments send no email, so check it from time to time.
 
 **One-time setup**
 

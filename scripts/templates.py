@@ -679,12 +679,12 @@ def build_contact(site: Site) -> str:
       <div class="field-row">
         <div class="field">
           <label for="name">Your name</label>
-          <input class="control" id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-err">
+          <input class="control" id="name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-err">
           <span class="field__error" id="name-err" role="alert"></span>
         </div>
         <div class="field">
           <label for="email">Your email</label>
-          <input class="control" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err">
+          <input class="control" id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="email-err">
           <span class="field__error" id="email-err" role="alert"></span>
         </div>
       </div>
@@ -699,11 +699,11 @@ def build_contact(site: Site) -> str:
       </div>
       <div class="field">
         <label for="message">Your message</label>
-        <textarea class="control" id="message" name="message" required aria-describedby="message-err"></textarea>
+        <textarea class="control" id="message" name="message" maxlength="5000" required aria-describedby="message-err"></textarea>
         <span class="field__error" id="message-err" role="alert"></span>
       </div>
       <button type="submit" class="btn">Send message {icon('arrow-right', 'i--arrow')}</button>
-      <p class="form-note">Your message goes straight to the author&rsquo;s inbox, delivered by <a href="https://formsubmit.co" rel="noopener noreferrer">FormSubmit</a>.</p>
+      <p class="form-note">Your message goes to the author by email, delivered by <a href="https://formsubmit.co" rel="noopener noreferrer">FormSubmit</a>, and a copy is kept in the site&rsquo;s private inbox.</p>
     </form>
     <div class="sent" data-sent tabindex="-1" data-show="false">
       <div class="notice" data-sent-notice role="status"><p data-sent-text></p></div>
@@ -792,7 +792,7 @@ def build_account(site: Site) -> str:
   <div data-member hidden>
     <p data-hello></p>
     <div class="notice notice--info account__admin" data-admin hidden>
-      <p><strong>You are the admin.</strong> <span data-pending></span> <a href="moderate.html">Moderate comments</a></p>
+      <p><strong>You are the admin.</strong> <span data-pending></span> <a href="moderate.html">Open admin inbox</a></p>
     </div>
     <ul class="reader-stats" data-stats></ul>
     <h2>My reading</h2>
@@ -834,7 +834,7 @@ def build_moderate(site: Site) -> str:
     body = f"""
 <div class="container--narrow page-hero">
   <p class="eyebrow">Admin only</p>
-  <h1>Moderate comments</h1>
+  <h1>Admin inbox</h1>
 </div>
 <section class="container--narrow moderate" data-moderate data-project="{esc(project)}" data-key="{esc(key)}">
   <noscript><p>This page needs JavaScript.</p></noscript>
@@ -842,8 +842,10 @@ def build_moderate(site: Site) -> str:
   <p class="comments__status" data-status role="status"></p>
   <div data-panel hidden>
     <div class="moderate__bar">
-      <button type="button" class="chip" data-view="pending" aria-pressed="true">Waiting</button>
-      <button type="button" class="chip" data-view="published" aria-pressed="false">Published</button>
+      <button type="button" class="chip" data-view="pending" aria-pressed="true">Waiting comments</button>
+      <button type="button" class="chip" data-view="published" aria-pressed="false">Published comments</button>
+      <button type="button" class="chip" data-view="new" aria-pressed="false">New messages</button>
+      <button type="button" class="chip" data-view="done" aria-pressed="false">Handled messages</button>
       <button type="button" class="btn btn--outline btn--sm" data-refresh>Refresh</button>
       <a class="btn btn--outline btn--sm" href="account.html">My account</a>
     </div>
@@ -854,8 +856,8 @@ def build_moderate(site: Site) -> str:
 """
     return page(
         site,
-        title="Moderate comments",
-        description="Private page where the author approves or deletes reader comments on Deep Calls.",
+        title="Admin inbox",
+        description="Private page where the author manages reader comments and contact messages on Deep Calls.",
         path="moderate.html",
         rp="",
         current=None,
@@ -921,7 +923,7 @@ def comments_section(site: Site, e: Essay) -> str:
     if not (project and key):
         return ""
     return f"""
-<section class="container--narrow comments" id="comments" aria-labelledby="comments-h" data-js-only data-comments data-project="{esc(project)}" data-key="{esc(key)}" data-slug="{esc(e.slug)}" data-title="{esc(e.title)}" data-notify="{esc(site.cfg['email'])}">
+<section class="container--narrow comments" id="comments" aria-labelledby="comments-h" data-js-only data-comments data-project="{esc(project)}" data-key="{esc(key)}" data-slug="{esc(e.slug)}">
   <h2 id="comments-h">Comments</h2>
   <p class="comments__status" data-comments-status role="status">Loading comments&hellip;</p>
   <ol class="comments__list" data-comments-list></ol>

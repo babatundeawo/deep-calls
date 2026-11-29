@@ -11,7 +11,7 @@
   if (!box) return;
 
   const DC = window.DC || {};
-  const { project, key, slug, title, notify } = box.dataset;
+  const { project, key, slug } = box.dataset;
   const root = `projects/${project}/databases/(default)/documents`;
   const api = `https://firestore.googleapis.com/v1/${root}`;
   const list = box.querySelector("[data-comments-list]");
@@ -109,15 +109,6 @@
       });
       form.reset();
       if (DC.toast) DC.toast("Thank you. Your comment will appear once approved.");
-      // Tell the author there is something to approve. A failure here loses nothing.
-      post(`https://formsubmit.co/ajax/${notify}`, {
-        _subject: `[Deep Calls] New comment to approve on "${title}"`,
-        _captcha: "false",
-        name,
-        comment: body,
-        essay: window.location.href.split("#")[0],
-        approve: new URL("../moderate.html", window.location.href).href,
-      }).catch(() => {});
     } catch {
       if (DC.toast) DC.toast("Your comment could not be posted. Please try again.");
     }

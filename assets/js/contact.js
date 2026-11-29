@@ -1,8 +1,8 @@
 /* ==========================================================================
    Contact form
-   Deep Calls is a static site with no server, so messages are delivered to the
-   author's inbox by FormSubmit (formsubmit.co). If delivery fails, the reader
-   is offered their own mail app or a copy of the message instead.
+   Each message is saved to the admin inbox (Firestore) and emailed to the
+   author by FormSubmit (formsubmit.co). Either one arriving counts as sent.
+   If both fail, the reader is offered their mail app or a copy instead.
    ========================================================================== */
 (() => {
   "use strict";
@@ -88,14 +88,44 @@
     sent.focus();
   };
 
+  const store = async () => {
+    const { fbProject: project, fbKey: key } = document.documentElement.dataset;
+    if (!project || !key) return false;
+    const root = `projects/${project}/databases/(default)/documents`;
+    const id = Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, "0")).join("");
+    const text = (value) => ({ stringValue: value });
+    const response = await fetch(`https://firestore.googleapis.com/v1/${root}:commit?key=${encodeURIComponent(key)}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ writes: [{
+        update: {
+          name: `${root}/messages/${id}`,
+          fields: {
+            name: text(fields.name.value.trim()),
+            email: text(fields.email.value.trim()),
+            topic: text(topic.value),
+            message: text(fields.message.value.trim()),
+            handled: { booleanValue: false },
+          },
+        },
+        updateTransforms: [{ fieldPath: "createdAt", setToServerValue: "REQUEST_TIME" }],
+        currentDocument: { exists: false },
+      }] }),
+      signal: AbortSignal.timeout(15000),
+    });
+    return response.ok;
+  };
+
   const send = async () => {
     if (sending) return;
+    if (honey && honey.value) return; // only bots fill this in
     sending = true;
     const message = compose();
     submit.dataset.state = "loading";
     submit.setAttribute("aria-disabled", "true");
     if (sent) sent.dataset.show = "false";
 
+    const saved = store().catch(() => false);
     const abort = new AbortController();
     const timer = setTimeout(() => abort.abort(), 15000);
     let ok = false;
@@ -122,6 +152,7 @@
       ok = false;
     }
     clearTimeout(timer);
+    ok = (await saved) || ok;
     sending = false;
     submit.removeAttribute("data-state");
     submit.removeAttribute("aria-disabled");
