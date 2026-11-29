@@ -1,50 +1,46 @@
 /* ==========================================================================
    Comment moderation (owner only)
-   Signs in with Firebase Authentication's REST API and manages comments in
-   Firestore. firestore.rules decide who may do this; this page only asks.
-   The sign-in token is kept in memory and never stored.
+   Uses the site sign-in (auth.js) to manage comments in Firestore.
+   firestore.rules decide who may do this; this page only asks.
    ========================================================================== */
 (() => {
   "use strict";
 
   const box = document.querySelector("[data-moderate]");
-  if (!box) return;
+  if (!box || !window.DC) return;
 
   const DC = window.DC || {};
   const { project, key } = box.dataset;
   const root = `projects/${project}/databases/(default)/documents`;
   const api = `https://firestore.googleapis.com/v1/${root}`;
   const titles = JSON.parse(box.querySelector("[data-titles]").textContent);
-  const form = box.querySelector("[data-login]");
+  const login = box.querySelector("[data-login]");
   const panel = box.querySelector("[data-panel]");
   const list = box.querySelector("[data-list]");
   const status = box.querySelector("[data-status]");
   const views = Array.from(box.querySelectorAll("[data-view]"));
-  let token = "";
   let view = "pending";
   let request = 0;
 
   const post = async (url, body) => {
-    const headers = { "Content-Type": "application/json" };
-    if (token) headers.Authorization = `Bearer ${token}`;
+    const headers = { "Content-Type": "application/json", Authorization: `Bearer ${await DC.account.token()}` };
     const response = await fetch(url, { method: "POST", headers, body: JSON.stringify(body) });
     if (!response.ok) throw Object.assign(new Error(`HTTP ${response.status}`), { status: response.status });
     return response.json();
   };
 
-  const signOut = (message) => {
-    token = "";
+  const askToSignIn = (message) => {
     request += 1;
     list.replaceChildren();
     panel.hidden = true;
-    form.hidden = false;
+    login.hidden = false;
     status.textContent = message || "";
   };
 
   const explain = (error, fallback) => {
-    if (error.status === 401) return signOut("Your sign-in has expired. Please sign in again.");
+    if (error.status === 401) return askToSignIn("Please sign in again.");
     status.textContent = error.status === 403
-      ? "Permission denied. Check that firestore.rules are published with your User UID."
+      ? "Permission denied. This account is not the admin, or the latest firestore.rules are not published."
       : fallback;
   };
 
@@ -127,31 +123,17 @@
     }
   };
 
-  form.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    status.textContent = "Signing in…";
-    try {
-      const result = await post(`https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=${encodeURIComponent(key)}`, {
-        email: form.elements.email.value.trim(),
-        password: form.elements.password.value,
-        returnSecureToken: true,
-      });
-      token = result.idToken;
-    } catch {
-      status.textContent = "Sign-in failed. Check your email and password.";
-      return;
-    }
-    form.elements.password.value = "";
-    form.hidden = true;
-    panel.hidden = false;
-    load();
-  });
-
   views.forEach((chip) => chip.addEventListener("click", () => {
     view = chip.dataset.view;
     views.forEach((c) => c.setAttribute("aria-pressed", String(c === chip)));
     load();
   }));
   box.querySelector("[data-refresh]").addEventListener("click", load);
-  box.querySelector("[data-signout]").addEventListener("click", () => signOut("Signed out."));
+
+  if (DC.account && DC.account.user()) {
+    panel.hidden = false;
+    load();
+  } else {
+    askToSignIn("");
+  }
 })();

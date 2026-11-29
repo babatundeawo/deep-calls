@@ -29,4 +29,12 @@ Moderate at `moderate.html` on the live site (for example <https://babatundeawo.
 3. Copy that user's **User UID**.
 4. **Firestore Database → Rules**: paste [`firestore.rules`](../firestore.rules), replace `PASTE_YOUR_USER_UID` with the UID, and **Publish**.
 
-Sign in, then use **Approve**, **Hide** or **Delete**. Reloading the page signs you out, and a sign-in lasts about an hour.
+Sign in, then use **Approve**, **Hide** or **Delete**. Sign in on `account.html` with that user; you stay signed in on that device until you sign out.
+
+## Reader accounts
+
+Readers can create a free account on `account.html` to keep reading progress, saved essays and private notes. Your own account is the admin: it is the User UID named in `firestore.rules`.
+
+**After any change to `firestore.rules`**, paste the whole file into **Firestore Database → Rules** and **Publish**. Also check that **Authentication → Settings → User actions** allows sign-up.
+
+Firebase sends the password reset emails; the wording is under **Authentication → Templates**.
