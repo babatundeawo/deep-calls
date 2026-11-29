@@ -97,7 +97,11 @@
       const admin = pending !== null;
       $("[data-admin]").hidden = !admin;
       $("[data-danger]").hidden = admin; // the owner account is managed in Firebase, so it cannot be deleted by accident
-      if (admin) $("[data-pending]").textContent = pending ? `${pending} waiting for approval.` : "Nothing waiting for approval.";
+      if (admin) {
+        const messages = await account.newMessages();
+        const mail = messages === null ? "Publish the latest firestore.rules to see messages." : "New messages: " + messages + ".";
+        $("[data-pending]").textContent = "Comments waiting: " + pending + ". " + mail;
+      }
     } catch (error) {
       if (error.status === 401) return signedOut("Please sign in again.");
       status.textContent = "Your reading could not be loaded. Check your connection and refresh.";

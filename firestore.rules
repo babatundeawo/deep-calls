@@ -26,6 +26,25 @@ service cloud.firestore {
       allow delete: if isOwner();
     }
 
+    // Contact messages: anyone may send one; only the owner can read or manage them.
+    match /messages/{id} {
+      allow read, delete: if isOwner();
+      allow create: if request.resource.data.keys().hasOnly(['name', 'email', 'topic', 'message', 'handled', 'createdAt'])
+        && request.resource.data.keys().hasAll(['name', 'email', 'topic', 'message', 'handled', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.email is string
+        && request.resource.data.email.size() > 0 && request.resource.data.email.size() <= 200
+        && request.resource.data.topic is string && request.resource.data.topic.size() <= 100
+        && request.resource.data.message is string
+        && request.resource.data.message.size() >= 5 && request.resource.data.message.size() <= 5000
+        && request.resource.data.handled == false
+        && request.resource.data.createdAt == request.time;
+      allow update: if isOwner()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['handled'])
+        && request.resource.data.handled is bool;
+    }
+
     // Each reader's progress, saved essays and notes. Only that reader may touch them.
     match /users/{uid}/essays/{slug} {
       allow read, delete: if request.auth != null && request.auth.uid == uid;
