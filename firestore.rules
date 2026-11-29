@@ -25,5 +25,19 @@ service cloud.firestore {
         && request.resource.data.approved is bool;
       allow delete: if isOwner();
     }
+
+    // Each reader's progress, saved essays and notes. Only that reader may touch them.
+    match /users/{uid}/essays/{slug} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && slug.size() <= 120
+        && request.resource.data.keys().hasOnly(['progress', 'saved', 'note', 'updatedAt'])
+        && (!('progress' in request.resource.data) || (request.resource.data.progress is int
+          && request.resource.data.progress >= 0 && request.resource.data.progress <= 100))
+        && (!('saved' in request.resource.data) || request.resource.data.saved is bool)
+        && (!('note' in request.resource.data) || (request.resource.data.note is string
+          && request.resource.data.note.size() <= 5000))
+        && request.resource.data.updatedAt == request.time;
+    }
   }
 }

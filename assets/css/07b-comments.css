@@ -88,3 +88,84 @@
 .moderate__actions {
   margin-top: var(--space-sm);
 }
+
+/* ---- Accounts and notes ---- */
+.account-link[data-signed-in="true"] {
+  background: var(--accent-bg);
+  color: var(--bg-raised);
+}
+
+.account {
+  padding-bottom: var(--space-xl);
+}
+
+.account [hidden],
+.notes [hidden] {
+  display: none;
+}
+
+.account h2,
+.notes h2 {
+  font-size: var(--step-3);
+  margin: var(--space-lg) 0 var(--space-sm);
+}
+
+.account__admin {
+  margin-block: var(--space-sm);
+}
+
+.reader-stats {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: var(--space-xs);
+}
+
+.reader-stat {
+  display: grid;
+  padding: var(--space-sm);
+  background: var(--bg-raised);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.reader-stat strong {
+  font: 600 var(--step-2) var(--font-display);
+}
+
+.reader-stat span,
+.dash__meta {
+  color: var(--text-3);
+  font-size: var(--step--1);
+}
+
+.dash__title {
+  font-weight: 600;
+}
+
+.dash__progress {
+  display: block;
+  width: 100%;
+  height: 0.5rem;
+  margin: var(--space-2xs) 0;
+  accent-color: var(--accent-bg);
+}
+
+.dash__meta {
+  margin: 0 0 var(--space-2xs);
+}
+
+.account__danger {
+  margin-top: var(--space-lg);
+}
+
+.notes {
+  padding-top: var(--space-xl);
+}
+
+@media print {
+  .notes {
+    display: none;
+  }
+}

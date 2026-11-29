@@ -125,5 +125,8 @@
     submit.removeAttribute("aria-disabled");
   });
 
+  const session = DC.account && DC.account.user();
+  if (session && session.name) form.elements.name.value = session.name;
+
   load();
 })();

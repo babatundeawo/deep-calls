@@ -39,7 +39,7 @@ CSP = "; ".join(
         "style-src 'self'",
         "img-src 'self' data:",
         "font-src 'self'",
-        "connect-src 'self' https://formsubmit.co https://firestore.googleapis.com https://identitytoolkit.googleapis.com",
+        "connect-src 'self' https://formsubmit.co https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self' mailto: https://formsubmit.co",
@@ -128,6 +128,10 @@ def brand(site: Site, rp: str) -> str:
 
 
 def header(site: Site, rp: str, current: str | None, icon: IconSet) -> str:
+    account = ""
+    if all(comments_config(site)):
+        cur = ' aria-current="page"' if current == "account" else ""
+        account = f'<a class="icon-btn account-link" href="{rp}account.html" data-account-link data-js-only aria-label="Sign in"{cur}>{icon("user")}</a>'
     links = "".join(
         f'<li><a class="nav__link" href="{rp}{href}"{" aria-current=\"page\"" if key == current else ""}>{label}</a></li>'
         for key, label, href in NAV
@@ -141,6 +145,7 @@ def header(site: Site, rp: str, current: str | None, icon: IconSet) -> str:
     <div class="nav__actions">
       <a class="search-trigger" href="{rp}library.html" data-search-open aria-keyshortcuts="Control+K Meta+K">{icon('search')}<span class="search-trigger__label">Search</span><kbd data-kbd-hint aria-hidden="true">Ctrl K</kbd></a>
       <button type="button" class="icon-btn theme-toggle" data-theme-toggle data-js-only aria-label="Dark mode" aria-pressed="false">{icon('sun', 'i-sun')}{icon('moon', 'i-moon')}</button>
+      {account}
     </div>
   </div>
 </header>"""
@@ -290,8 +295,11 @@ def page(
     icon.need("search", "arrow-up", "sun", "moon", "home", "book", "bookmark", "compass")
     header_html = header(site, rp, current, icon)
     footer_html = footer(site, rp, icon)
+    project, key = comments_config(site)
+    fb_attrs = f' data-fb-project="{esc(project)}" data-fb-key="{esc(key)}"' if project and key else ""
+    base_scripts = ["core", "shelf", "auth"] if fb_attrs else ["core", "shelf"]
     script_tags = "\n".join(
-        f'<script src="{rp}assets/js/{name}.js?v={site.version}" defer></script>' for name in ["core", "shelf", *(scripts or [])]
+        f'<script src="{rp}assets/js/{name}.js?v={site.version}" defer></script>' for name in [*base_scripts, *(scripts or [])]
     )
     head_html = head(
         site,
@@ -318,7 +326,7 @@ def page(
 {icon.sprite()}
 {script_tags}"""
     return f"""<!doctype html>
-<html lang="{esc(site.cfg['language'])}" class="no-js" data-root="{esc(root_attr if root_attr is not None else rp)}">
+<html lang="{esc(site.cfg['language'])}" class="no-js" data-root="{esc(root_attr if root_attr is not None else rp)}"{fb_attrs}>
 <head>
 {head_html}
 </head>
@@ -740,39 +748,108 @@ def comments_config(site: Site) -> tuple[str, str]:
     return cfg.get("firebase_project_id", "").strip(), cfg.get("firebase_api_key", "").strip()
 
 
+def titles_json(site: Site) -> str:
+    return f'<script type="application/json" data-titles>{ld_json({e.slug: e.title for e in site.essays})}</script>'
+
+
+def build_account(site: Site) -> str:
+    icon = IconSet()
+    body = f"""
+<div class="container--narrow page-hero">
+  <p class="eyebrow">Your reading</p>
+  <h1>My account</h1>
+</div>
+<section class="container--narrow account" data-account>
+  <noscript><p>Accounts need JavaScript. Every essay can still be read without one.</p></noscript>
+  <p class="comments__status" data-status role="status"></p>
+
+  <div data-guest hidden>
+    <div class="moderate__bar">
+      <button type="button" class="chip" data-mode="signin" aria-pressed="true">Sign in</button>
+      <button type="button" class="chip" data-mode="signup" aria-pressed="false">Create account</button>
+    </div>
+    <form data-auth-form>
+      <div class="field" data-name-field hidden>
+        <label for="a-name">Your name</label>
+        <input class="control" id="a-name" name="name" type="text" autocomplete="name" maxlength="60">
+      </div>
+      <div class="field">
+        <label for="a-email">Email</label>
+        <input class="control" id="a-email" name="email" type="email" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="a-password">Password</label>
+        <input class="control" id="a-password" name="password" type="password" autocomplete="current-password" required>
+      </div>
+      <div class="moderate__bar">
+        <button type="submit" class="btn" data-submit>Sign in</button>
+        <button type="button" class="btn btn--outline btn--sm" data-reset>Forgot password</button>
+      </div>
+    </form>
+    <p class="form-note">A free account keeps your reading progress, saved essays and notes across devices. Reading never needs one. We store your name, email and that reading data with Google Firebase. Notes are hidden from other readers; the site owner, who runs the database, could technically see them. You can delete your account at any time.</p>
+  </div>
+
+  <div data-member hidden>
+    <p data-hello></p>
+    <div class="notice notice--info account__admin" data-admin hidden>
+      <p><strong>You are the admin.</strong> <span data-pending></span> <a href="moderate.html">Moderate comments</a></p>
+    </div>
+    <ul class="reader-stats" data-stats></ul>
+    <h2>My reading</h2>
+    <ul class="comments__list" data-reading></ul>
+    <h2>My notes</h2>
+    <ul class="comments__list" data-notes></ul>
+    <button type="button" class="btn btn--outline btn--sm" data-signout>Sign out</button>
+    <details class="account__danger" data-danger hidden>
+      <summary>Delete my account</summary>
+      <form data-delete-form>
+        <div class="field">
+          <label for="a-confirm">Enter your password to confirm</label>
+          <input class="control" id="a-confirm" name="confirm" type="password" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn btn--outline btn--sm">Delete account and notes</button>
+      </form>
+    </details>
+  </div>
+  {titles_json(site)}
+</section>
+"""
+    return page(
+        site,
+        title="My account",
+        description="Sign in to Deep Calls to see your reading progress, saved essays and private notes.",
+        path="account.html",
+        rp="",
+        current="account",
+        body=body,
+        icon=icon,
+        scripts=["account"],
+        noindex=True,
+    )
+
+
 def build_moderate(site: Site) -> str:
     icon = IconSet()
     project, key = comments_config(site)
-    titles = ld_json({e.slug: e.title for e in site.essays})
     body = f"""
 <div class="container--narrow page-hero">
-  <p class="eyebrow">Owner only</p>
+  <p class="eyebrow">Admin only</p>
   <h1>Moderate comments</h1>
 </div>
 <section class="container--narrow moderate" data-moderate data-project="{esc(project)}" data-key="{esc(key)}">
   <noscript><p>This page needs JavaScript.</p></noscript>
-  <form data-login data-js-only>
-    <div class="field">
-      <label for="m-email">Email</label>
-      <input class="control" id="m-email" name="email" type="email" autocomplete="username" required>
-    </div>
-    <div class="field">
-      <label for="m-password">Password</label>
-      <input class="control" id="m-password" name="password" type="password" autocomplete="current-password" required>
-    </div>
-    <button type="submit" class="btn">Sign in</button>
-  </form>
+  <p data-login hidden><a class="btn" href="account.html">Sign in as admin</a></p>
   <p class="comments__status" data-status role="status"></p>
   <div data-panel hidden>
     <div class="moderate__bar">
       <button type="button" class="chip" data-view="pending" aria-pressed="true">Waiting</button>
       <button type="button" class="chip" data-view="published" aria-pressed="false">Published</button>
       <button type="button" class="btn btn--outline btn--sm" data-refresh>Refresh</button>
-      <button type="button" class="btn btn--outline btn--sm" data-signout>Sign out</button>
+      <a class="btn btn--outline btn--sm" href="account.html">My account</a>
     </div>
     <ol class="comments__list" data-list></ol>
   </div>
-  <script type="application/json" data-titles>{titles}</script>
+  {titles_json(site)}
 </section>
 """
     return page(
@@ -866,6 +943,26 @@ def comments_section(site: Site, e: Essay) -> str:
 """
 
 
+def notes_section(site: Site, e: Essay) -> str:
+    """Private notes for signed-in readers."""
+    if not all(comments_config(site)):
+        return ""
+    return f"""
+<section class="container--narrow notes" id="notes" aria-labelledby="notes-h" data-js-only data-notes-box data-slug="{esc(e.slug)}">
+  <h2 id="notes-h">My notes</h2>
+  <p data-note-guest><a href="../account.html">Sign in or create a free account</a> to keep private notes and track your reading.</p>
+  <form hidden>
+    <div class="field">
+      <label for="note">Only you see this on the site</label>
+      <textarea class="control" id="note" name="note" maxlength="5000"></textarea>
+    </div>
+    <button type="submit" class="btn btn--sm">Save note</button>
+    <p class="comments__status" data-note-status role="status"></p>
+  </form>
+</section>
+"""
+
+
 def build_essay(site: Site, e: Essay) -> str:
     icon = IconSet()
     rp = "../"
@@ -949,6 +1046,7 @@ def build_essay(site: Site, e: Essay) -> str:
 </div>
 </article>
 
+{notes_section(site, e)}
 {comments_section(site, e)}
 {postnav}
 <section class="container more" aria-labelledby="more-h">
@@ -992,7 +1090,7 @@ def build_essay(site: Site, e: Essay) -> str:
         current="library",
         body=body,
         icon=icon,
-        scripts=["article", "comments"] if comments_section(site, e) else ["article"],
+        scripts=["article", "notes", "comments"] if comments_section(site, e) else ["article"],
         og_image=f"assets/og/{e.slug}.png",
         og_alt=f"{e.title}, an essay on {site.name}",
         og_type="article",

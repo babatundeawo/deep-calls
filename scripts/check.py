@@ -151,7 +151,7 @@ def main() -> int:
             warnings.append(f"{rel}: meta description is {len(desc)} characters (search results cut it near 160)")
         elif len(desc) < 50:
             warnings.append(f"{rel}: meta description is short ({len(desc)} characters)")
-        if rel.name not in ("404.html", "moderate.html") and not p.canonical:
+        if rel.name not in ("404.html", "moderate.html", "account.html") and not p.canonical:
             errors.append(f"{rel}: missing canonical link")
         if not p.csp:
             errors.append(f"{rel}: missing Content-Security-Policy")

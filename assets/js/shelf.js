@@ -13,6 +13,7 @@
   const SIZE_KEY = "deepcalls-textsize";
   const LAST_KEY = "deepcalls-last";
   const listeners = [];
+  const toggleHooks = [];
 
   const read = (key, fallback) => {
     try { return JSON.parse(DC.store.get(key)) ?? fallback; } catch { return fallback; }
@@ -45,10 +46,13 @@
     if (at >= 0) list.splice(at, 1); else list.push(slug);
     write(SAVED_KEY, list);
     paint();
+    toggleHooks.forEach((fn) => fn(slug, at < 0));
     return at < 0;
   };
 
-  DC.shelf = { has, list: saved, toggle, onChange: (fn) => listeners.push(fn) };
+  const replace = (list) => { write(SAVED_KEY, list); paint(); };
+
+  DC.shelf = { has, list: saved, toggle, replace, onChange: (fn) => listeners.push(fn), onToggle: (fn) => toggleHooks.push(fn) };
 
   document.querySelectorAll("[data-save]").forEach((btn) => {
     btn.addEventListener("click", () => {
