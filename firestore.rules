@@ -5,7 +5,7 @@ service cloud.firestore {
     // Only the owner can read waiting comments, approve, hide or delete them.
     // Replace PASTE_YOUR_USER_UID (Authentication > Users > User UID) before publishing.
     function isOwner() {
-      return request.auth != null && request.auth.uid == 'PASTE_YOUR_USER_UID';
+      return request.auth != null && request.auth.uid == 'VkrTuIj1d9YfeUlZrm7fPPRAVIL2';
     }
 
     match /comments/{id} {
