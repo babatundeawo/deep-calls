@@ -2,7 +2,7 @@
 title: Above Thy Fellows
 subtitle: Ambition, excellence and the oil of Hebrews 1:9
 category: Grace & Identity
-topics: Ambition, Calling
+topics: Ambition, Calling, Humility, Prosperity teaching, Nigeria
 verse: Thou hast loved righteousness, and hated iniquity; therefore God, even thy God, hath anointed thee with the oil of gladness above thy fellows.
 verse_ref: Hebrews 1:9 (KJV)
 summary: Hebrews 1:9 is about the Son first. It rules out praising smallness and selling oil, and it leaves a place for ambition that serves, works well and can wait.

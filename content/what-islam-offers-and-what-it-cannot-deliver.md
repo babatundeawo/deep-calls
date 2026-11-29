@@ -2,7 +2,7 @@
 title: What Islam Offers and What It Cannot Deliver
 subtitle: A Christian answer to the strongest Muslim claims, given in words a Muslim would accept
 category: Hard Questions
-topics: Other faiths, Jesus
+topics: Other faiths, Jesus, Apologetics, Salvation, The cross
 verse: For there is one God, and there is one mediator between God and men, the man Christ Jesus, who gave himself as a ransom for all, which is the testimony given at the proper time.
 verse_ref: 1 Timothy 2:5 to 6 (ESV)
 summary: A Christian states the strongest Muslim claims fairly, answers each in full, and asks what a religion of submission can do for a heart that knows its own failure.

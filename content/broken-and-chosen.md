@@ -3,7 +3,7 @@ title: Broken and Chosen
 subtitle: Why God keeps calling people the world would not hire
 summary: God keeps choosing the slow of speech, the limping and the grieving, and the Bible gives the reason: the bread is broken before it is given, and the Giver was broken first.
 category: Grace & Identity
-topics: Calling, Identity
+topics: Calling, Identity, Suffering, Prosperity teaching, The cross
 verse: But God chose what is foolish in the world to shame the wise; God chose what is weak in the world to shame the strong;
 verse_ref: 1 Corinthians 1:27 (ESV)
 ---

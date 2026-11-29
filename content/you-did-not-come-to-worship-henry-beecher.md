@@ -2,7 +2,7 @@
 title: You Did Not Come to Worship Henry Beecher
 subtitle: A famous story about an empty pulpit, and what church is for
 category: Church & Culture
-topics: Church, Worship
+topics: Church, Worship, Leadership, Nigeria
 verse: God is spirit, and his worshipers must worship in the Spirit and in truth.
 verse_ref: John 4:24 (NIV)
 summary: A story told for generations about an empty pulpit, offered honestly as a story, and what the Bible says church is for when the famous voice is not there.

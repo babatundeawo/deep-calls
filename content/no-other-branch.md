@@ -2,7 +2,7 @@
 title: No Other Branch
 subtitle: On gods that cannot save and the one who can
 category: Hard Questions
-topics: Jesus, Other faiths, Salvation
+topics: Jesus, Other faiths, Salvation, Apologetics, Evangelism, Truth
 verse: You shall have no other gods before me.
 verse_ref: Exodus 20:3 (ESV)
 summary: Jesus claimed to be the only way to the Father. What that means beside pluralism and inclusivism, and for neighbours and those who never heard.

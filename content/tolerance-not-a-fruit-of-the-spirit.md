@@ -3,7 +3,7 @@ title: When Loving People Means Telling Them the Truth
 subtitle: Patience is a fruit of the Spirit, and approval is not on the list
 summary: Tolerance once meant bearing patiently with people who differ. Approving every belief is another thing, because love tells the truth and stays.
 category: Church & Culture
-topics: Truth, Culture, Church
+topics: Truth, Culture, Church, Holy Spirit, Evangelism
 verse: Faithful are the wounds of a friend; profuse are the kisses of an enemy.
 verse_ref: Proverbs 27:6 (ESV)
 ---

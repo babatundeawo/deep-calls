@@ -2,7 +2,7 @@
 title: The Devil Doesn't Matter
 subtitle: What a physics lesson gets right about the enemy, where it breaks, and what the Bible says instead
 category: Spiritual Warfare
-topics: Scripture, Assurance
+topics: Scripture, Assurance, Spiritual warfare, The cross
 verse: I saw Satan fall like lightning from heaven.
 verse_ref: Luke 10:18 (ESV)
 featured: 6

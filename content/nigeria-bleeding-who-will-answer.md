@@ -2,7 +2,7 @@
 title: Who Will Answer Nigeria's Bleeding
 subtitle: A lament, an argument and a duty for the church
 category: Church & Culture
-topics: Nigeria, Justice, Suffering
+topics: Nigeria, Justice, Suffering, Church, Leadership, Hope
 verse: A voice was heard in Ramah, weeping and loud lamentation, Rachel weeping for her children; she refused to be comforted, because they are no more.
 verse_ref: Matthew 2:18 (ESV)
 summary: What Oriire, the courts and the kidnap figures show about Nigeria's bloodshed, and what lament, justice and the church's duty require of believers now.

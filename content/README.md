@@ -18,7 +18,7 @@ Every essay here follows the same house rules, so the library reads as one voice
 * Scripture is quoted in one translation per quotation and named. Other quotations are used only when they were checked against a source.
 * No indigenous language phrases or proverbs. Names of people and places are fine.
 * Constructed scenes are labelled as scenes, and nothing is presented as invented personal memory.
-* Give each essay one `category` and two or three comma separated `topics` (for example `topics: Providence, Waiting`), reusing existing topics where they fit.
+* Give each essay one `category` and three to six comma separated `topics` (for example `topics: Providence, Waiting, Hope`), reusing existing topics where they fit.
 * The details block should carry a short plain `subtitle`, and the `title` should stay under ten words with no colon.
 * Each essay ends with a References section: Biblical references first, then other sources in one alphabetical APA 7 list, then any Translation Notices.
 

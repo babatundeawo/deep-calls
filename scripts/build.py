@@ -30,7 +30,7 @@ except ImportError:  # pragma: no cover
 
 DIST = ROOT / "dist"
 ASSETS = ROOT / "assets"
-JS_FILES = ["core", "shelf", "home", "library", "article", "comments", "contact"]
+JS_FILES = ["core", "shelf", "home", "library", "article", "comments", "contact", "moderate"]
 
 
 def write(path: Path, text: str) -> None:
@@ -96,6 +96,8 @@ def main() -> int:
     write(DIST / "about.html", t.build_about(site))
     write(DIST / "contact.html", t.build_contact(site))
     write(DIST / "404.html", t.build_404(site))
+    if all(t.comments_config(site)):
+        write(DIST / "moderate.html", t.build_moderate(site))
     for essay in site.essays:
         write(DIST / essay.url, t.build_essay(site, essay))
 

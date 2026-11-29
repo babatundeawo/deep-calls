@@ -2,7 +2,7 @@
 title: Why Israel Could Not Walk Around Jericho
 subtitle: Thirteen laps, a silent army and the shut gate at the start of the Promised Land
 category: Sovereignty
-topics: Providence, Faith, Scripture
+topics: Providence, Faith, Scripture, Waiting, Worship
 verse: The LORD will fight for you, and you have only to be silent.
 verse_ref: Exodus 14:14 (ESV)
 summary: Why God had Israel march thirteen times round Jericho instead of letting them pass it by, and what its position, its promise to Rahab and its silence teach about trust.

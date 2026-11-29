@@ -59,3 +59,32 @@
     display: none;
   }
 }
+
+/* ---- Moderation page ---- */
+.moderate {
+  padding-bottom: var(--space-xl);
+}
+
+.moderate [hidden] {
+  display: none;
+}
+
+.moderate__bar,
+.moderate__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.moderate__bar {
+  margin-bottom: var(--space-md);
+}
+
+.moderate__essay {
+  margin: 0 0 var(--space-2xs);
+  font-size: var(--step--1);
+}
+
+.moderate__actions {
+  margin-top: var(--space-sm);
+}

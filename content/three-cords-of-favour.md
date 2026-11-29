@@ -2,7 +2,7 @@
 title: The Cord That Is Not Quickly Broken
 subtitle: What Proverbs, Genesis, Esther and Luke say about the favour of God
 category: Wisdom
-topics: Wisdom, Marriage, Jesus
+topics: Wisdom, Marriage, Jesus, Prosperity teaching
 verse: A threefold cord is not quickly broken.
 verse_ref: Ecclesiastes 4:12 (ESV)
 summary: Three sayings in Proverbs on the favour of the LORD, tested against Joseph, Esther, Mary and Jesus, and against the way Nigerian churches use the word.

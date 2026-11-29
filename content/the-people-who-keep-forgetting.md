@@ -2,7 +2,7 @@
 title: The People Who Keep Forgetting a Faithful God
 subtitle: Why the Bible builds remembering into stones, tables, records and choices made in the dark
 category: Sovereignty
-topics: Providence, Faith
+topics: Providence, Faith, Prayer, Worship, Hope
 verse: But this I call to mind, and therefore I have hope.
 verse_ref: Lamentations 3:21 (ESV)
 summary: Forgetting what God has done is the oldest trouble in the Bible, and Scripture answers it with stones, a table, written records and memory chosen on purpose.

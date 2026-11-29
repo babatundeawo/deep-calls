@@ -2,7 +2,7 @@
 title: What the Bible Says About Generational Curses
 subtitle: A full case for taking family patterns seriously and fearing them less
 category: Hard Questions
-topics: Family, Scripture
+topics: Family, Scripture, Spiritual warfare, Grace, The cross
 verse: The soul who sins shall die. The son shall not suffer for the iniquity of the father, nor the father suffer for the iniquity of the son.
 verse_ref: Ezekiel 18:20 (ESV)
 summary: Family patterns of sin and suffering are real, but Scripture teaches no inherited curse that Christ has not already carried, and it gives a believer a new Father.

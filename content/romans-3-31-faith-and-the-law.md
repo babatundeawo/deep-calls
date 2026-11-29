@@ -2,7 +2,7 @@
 title: Why Paul Says Faith Does Not Cancel the Law
 subtitle: A plain look at Romans 3:31 and why a believer cannot simply abandon the law
 category: Grace & Identity
-topics: Scripture, Salvation, Faith
+topics: Scripture, Salvation, Faith, Grace, Holy Spirit, The cross
 verse: "Do we then overthrow the law by this faith? By no means! On the contrary, we uphold the law."
 verse_ref: Romans 3:31 (ESV)
 summary: Paul answers the charge that faith makes the law pointless by showing how Christ carries its verdict and the Spirit writes its demand on the heart.

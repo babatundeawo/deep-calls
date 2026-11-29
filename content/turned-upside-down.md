@@ -3,7 +3,7 @@ title: Turned Upside Down
 subtitle: The subversive intelligence of heaven
 summary: The crowd in Thessalonica meant an insult, yet it named how Jesus rules, by giving, serving and dying. The early church and Nigeria show what followed.
 category: Church & Culture
-topics: Church, Culture
+topics: Church, Culture, Humility, Leadership, Nigeria
 verse: For my thoughts are not your thoughts, neither are your ways my ways, declares the Lord.
 verse_ref: Isaiah 55:8 (ESV)
 ---
