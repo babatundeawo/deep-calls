@@ -1,9 +1,8 @@
 /* ==========================================================================
    Contact form
-   Deep Calls is a static site with no server, so the form composes an email
-   in the reader's own mail app (mailto:). Nothing is sent to or stored by
-   this website. A visible fallback offers to copy the message in case no
-   mail app opens.
+   Deep Calls is a static site with no server, so messages are delivered to the
+   author's inbox by FormSubmit (formsubmit.co). If delivery fails, the reader
+   is offered their own mail app or a copy of the message instead.
    ========================================================================== */
 (() => {
   "use strict";
@@ -20,7 +19,11 @@
   const topic = form.querySelector("#topic");
   const submit = form.querySelector("[type=submit]");
   const sent = document.querySelector("[data-sent]");
+  const honey = form.querySelector("[name=_honey]");
   const DC = window.DC || {};
+  let sending = false;
+
+  form.noValidate = true; // the messages below replace the browser's own bubbles
 
   const setError = (input, message) => {
     const field = input.closest(".field");
@@ -65,26 +68,64 @@
       return;
     }
 
+    send();
+  });
+
+  const showResult = (ok, message) => {
+    if (!sent) return;
+    const notice = sent.querySelector("[data-sent-notice]");
+    notice.className = `notice notice--${ok ? "success" : "error"}`;
+    sent.querySelector("[data-sent-text]").textContent = ok
+      ? "Message sent. Thank you, you should hear back within a few days."
+      : "Your message could not be sent from this page. It is still in the form, and you can send it another way.";
+    sent.querySelector("[data-sent-fallback]").hidden = ok;
+    sent.querySelector("[data-mailto]").href = message.href;
+    sent.querySelector("[data-copy-message]").onclick = async () => {
+      const copied = DC.copyText ? await DC.copyText(`To: ${to}\nSubject: ${message.subject}\n\n${message.body}`) : false;
+      if (DC.toast) DC.toast(copied ? "Message copied" : "Couldn’t copy. Select the text in the box instead.");
+    };
+    sent.dataset.show = "true";
+    sent.focus();
+  };
+
+  const send = async () => {
+    if (sending) return;
+    sending = true;
     const message = compose();
     submit.dataset.state = "loading";
     submit.setAttribute("aria-disabled", "true");
-    setTimeout(() => {
-      window.location.href = message.href;
-      submit.removeAttribute("data-state");
-      submit.removeAttribute("aria-disabled");
-      if (sent) {
-        sent.dataset.show = "true";
-        const mailLink = sent.querySelector("[data-mailto]");
-        if (mailLink) mailLink.href = message.href;
-        const copyBtn = sent.querySelector("[data-copy-message]");
-        if (copyBtn) {
-          copyBtn.onclick = async () => {
-            const ok = DC.copyText ? await DC.copyText(`To: ${to}\nSubject: ${message.subject}\n\n${message.body}`) : false;
-            if (DC.toast) DC.toast(ok ? "Message copied" : "Couldn’t copy. Select the text in the box instead.");
-          };
-        }
-        sent.focus();
-      }
-    }, 350);
-  });
+    if (sent) sent.dataset.show = "false";
+
+    const abort = new AbortController();
+    const timer = setTimeout(() => abort.abort(), 15000);
+    let ok = false;
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${to}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: fields.name.value.trim(),
+          email: fields.email.value.trim(),
+          topic: topic.value,
+          message: fields.message.value.trim(),
+          _subject: message.subject,
+          _template: "table",
+          _captcha: "false",
+          _honey: honey ? honey.value : "",
+        }),
+        signal: abort.signal,
+      });
+      const result = await response.json();
+      // FormSubmit answers 200 with success "false" for, e.g., an address not yet activated.
+      ok = response.ok && String(result.success) === "true";
+    } catch {
+      ok = false;
+    }
+    clearTimeout(timer);
+    sending = false;
+    submit.removeAttribute("data-state");
+    submit.removeAttribute("aria-disabled");
+    if (ok) form.reset();
+    showResult(ok, message);
+  };
 })();

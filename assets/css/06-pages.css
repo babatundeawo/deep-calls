@@ -383,3 +383,16 @@
 .stats--spaced {
   margin-top: var(--space-2xl);
 }
+
+/* Honeypot field: off screen for people, still visible to simple bots */
+.hp {
+  position: absolute;
+  left: -100vw;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.sent__actions[hidden] {
+  display: none;
+}

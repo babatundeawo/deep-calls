@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Anyone may submit a comment (always unapproved) and read approved ones.
+    // Approving and deleting happen in the Firebase console, which bypasses these rules.
+    match /comments/{id} {
+      allow read: if resource.data.approved == true;
+      allow create: if request.resource.data.keys().hasOnly(['slug', 'name', 'body', 'approved', 'createdAt'])
+        && request.resource.data.keys().hasAll(['slug', 'name', 'body', 'approved', 'createdAt'])
+        && request.resource.data.slug is string
+        && request.resource.data.slug.size() > 0 && request.resource.data.slug.size() <= 120
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 60
+        && request.resource.data.body is string
+        && request.resource.data.body.size() >= 2 && request.resource.data.body.size() <= 2000
+        && request.resource.data.approved == false
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if false;
+    }
+  }
+}

@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Essay comments
+   ========================================================================== */
+.comments {
+  padding-block: var(--space-xl);
+}
+
+.comments h2 {
+  font-size: var(--step-3);
+  margin-bottom: var(--space-sm);
+}
+
+.comments h3 {
+  font-size: var(--step-2);
+  margin-bottom: var(--space-sm);
+}
+
+.comments__status {
+  color: var(--text-3);
+}
+
+.comments__list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.comment {
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-raised);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  overflow-wrap: anywhere;
+}
+
+.comment__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2xs);
+  margin: 0 0 var(--space-2xs);
+  font-family: var(--font-ui);
+}
+
+.comment__head time {
+  color: var(--text-3);
+  font-size: var(--step--1);
+}
+
+.comment__body {
+  margin: 0;
+  white-space: pre-line;
+}
+
+@media print {
+  .comments {
+    display: none;
+  }
+}

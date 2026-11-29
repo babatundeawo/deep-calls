@@ -39,10 +39,10 @@ CSP = "; ".join(
         "style-src 'self'",
         "img-src 'self' data:",
         "font-src 'self'",
-        "connect-src 'self'",
+        "connect-src 'self' https://formsubmit.co https://firestore.googleapis.com",
         "object-src 'none'",
         "base-uri 'self'",
-        "form-action 'self' mailto:",
+        "form-action 'self' mailto: https://formsubmit.co",
         "manifest-src 'self'",
     ]
 )
@@ -665,7 +665,9 @@ def build_contact(site: Site) -> str:
 
 <section class="container contact-grid">
   <div>
-    <form data-contact-form data-to="{email}" action="mailto:{email}" method="post" enctype="text/plain" novalidate>
+    <form data-contact-form data-to="{email}" action="https://formsubmit.co/{email}" method="post">
+      <div class="hp" aria-hidden="true"><label for="_honey">Leave this empty</label><input id="_honey" name="_honey" type="text" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="_template" value="table">
       <div class="field-row">
         <div class="field">
           <label for="name">Your name</label>
@@ -693,11 +695,11 @@ def build_contact(site: Site) -> str:
         <span class="field__error" id="message-err" role="alert"></span>
       </div>
       <button type="submit" class="btn">Send message {icon('arrow-right', 'i--arrow')}</button>
-      <p class="form-note">This opens your email app with the message pre-filled. Deep Calls is a static site with no server, so nothing is stored here.</p>
+      <p class="form-note">Your message goes straight to the author&rsquo;s inbox, delivered by <a href="https://formsubmit.co" rel="noopener noreferrer">FormSubmit</a>.</p>
     </form>
     <div class="sent" data-sent tabindex="-1" data-show="false">
-      <div class="notice notice--info"><p><strong>Your email app should be opening.</strong> If nothing happened, you can send it another way.</p></div>
-      <div class="sent__actions">
+      <div class="notice" data-sent-notice role="status"><p data-sent-text></p></div>
+      <div class="sent__actions" data-sent-fallback hidden>
         <a class="btn btn--outline btn--sm" data-mailto href="mailto:{email}">Open in email app</a>
         <button type="button" class="btn btn--outline btn--sm" data-copy-message>{icon('copy')} Copy message</button>
       </div>
@@ -775,6 +777,35 @@ def related(site: Site, e: Essay, count: int = 3) -> list[Essay]:
     start = site.essays.index(e)
     others = others[start % max(1, len(others)):] + others[: start % max(1, len(others))]
     return (after + others)[:count]
+
+
+def comments_section(site: Site, e: Essay) -> str:
+    """Reader comments, stored in Firestore. Left out until Firebase is configured."""
+    cfg = site.cfg.get("comments") or {}
+    project, key = cfg.get("firebase_project_id", "").strip(), cfg.get("firebase_api_key", "").strip()
+    if not (project and key):
+        return ""
+    return f"""
+<section class="container--narrow comments" id="comments" aria-labelledby="comments-h" data-js-only data-comments data-project="{esc(project)}" data-key="{esc(key)}" data-slug="{esc(e.slug)}" data-title="{esc(e.title)}" data-notify="{esc(site.cfg['email'])}">
+  <h2 id="comments-h">Comments</h2>
+  <p class="comments__status" data-comments-status role="status">Loading comments&hellip;</p>
+  <ol class="comments__list" data-comments-list></ol>
+  <form data-comment-form>
+    <h3>Join the conversation</h3>
+    <div class="hp" aria-hidden="true"><label for="c-website">Leave this empty</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <div class="field">
+      <label for="c-name">Your name</label>
+      <input class="control" id="c-name" name="name" type="text" autocomplete="name" maxlength="60" required>
+    </div>
+    <div class="field">
+      <label for="c-body">Your comment</label>
+      <textarea class="control" id="c-body" name="body" minlength="2" maxlength="2000" required></textarea>
+    </div>
+    <button type="submit" class="btn">Post comment</button>
+    <p class="form-note">No account needed. Comments appear after the author approves them. Your name and comment are public once approved.</p>
+  </form>
+</section>
+"""
 
 
 def build_essay(site: Site, e: Essay) -> str:
@@ -860,6 +891,7 @@ def build_essay(site: Site, e: Essay) -> str:
 </div>
 </article>
 
+{comments_section(site, e)}
 {postnav}
 <section class="container more" aria-labelledby="more-h">
   <div class="more__head"><h2 id="more-h">Keep reading</h2><a class="link" href="{rp}library.html">Full library</a></div>
@@ -902,7 +934,7 @@ def build_essay(site: Site, e: Essay) -> str:
         current="library",
         body=body,
         icon=icon,
-        scripts=["article"],
+        scripts=["article", "comments"] if comments_section(site, e) else ["article"],
         og_image=f"assets/og/{e.slug}.png",
         og_alt=f"{e.title}, an essay on {site.name}",
         og_type="article",
