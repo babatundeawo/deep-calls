@@ -5,7 +5,7 @@ category: Hard Questions
 topics: Apologetics, Other faiths, Jesus, The cross, Scripture, Salvation
 verse: Yet do it with gentleness and respect.
 verse_ref: 1 Peter 3:15 (ESV)
-summary: A Muslim law graduate and a Christian accountant spend a Saturday afternoon in a Nigerian canteen asking each other their hardest questions, conceding what is true and holding to what they believe.
+summary: A Muslim law graduate and a Christian accountant ask each other their hardest questions in a Nigerian canteen, conceding what is true and holding to what they believe.
 ---
 
 *A drama in conversation*
