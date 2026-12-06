@@ -1036,7 +1036,7 @@ def build_essay(site: Site, e: Essay) -> str:
 <article data-essay-page data-ehue="{site.ehue(e)}" data-slug="{esc(e.slug)}" data-title="{esc(e.title)}">
 <div class="container essay-head">
   <a class="back" href="{rp}library.html">{icon('arrow-left')}Library</a>
-  <a class="tag" href="{site.cat_href(rp, e.category)}" data-hue="{site.hue[e.category]}">{esc(e.category)}</a>
+  <a class="tag" href="{site.cat_href(rp, e.category)}" data-hue="{site.hue[e.category]}">{esc(e.category)}</a>{f' <span class="tag">&middot; {esc(part_label(site, e))}</span>' if part_label(site, e) else ''}
   <h1>{esc(e.title)}</h1>
   {sub}
   {series_html}
@@ -1113,7 +1113,7 @@ def build_essay(site: Site, e: Essay) -> str:
     icon.need("copy")
     return page(
         site,
-        title=e.title,
+        title=f"{e.title} ({part_label(site, e)})" if part_label(site, e) else e.title,
         description=desc,
         path=e.url,
         rp=rp,

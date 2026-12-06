@@ -954,6 +954,7 @@ And if you are a Muslim reading this, with your own sheet of questions, I'd say 
 
 ### Biblical References
 
+* **1 Peter 3:15 (ESV).** The epigraph, on giving an answer with gentleness and respect.
 * **Genesis 1:26 (ESV).** First "us" passage; opens the Old Testament plurality sequence.
 * **Genesis 3:22 (ESV).** A further "us" text.
 * **Genesis 1:27; 2:24; 11:7; 18:1 to 2; 18:25; 22:2 (cited, not quoted).** Image of God (singular), oneness as a unity, the Babel "us," the LORD appearing at Mamre, the Judge of all the earth, and the word for a solitary son.
