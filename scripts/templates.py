@@ -347,6 +347,18 @@ def breadcrumb(items: list[tuple[str, str | None]]) -> str:
     return f'<nav class="breadcrumb" aria-label="Breadcrumb"><ol>{"".join(lis)}</ol></nav>'
 
 
+def series_parts(site: Site, e: Essay) -> list[Essay]:
+    """Every essay in the same series, in part order. Empty when the essay is not in a series."""
+    if not e.series:
+        return []
+    return sorted((x for x in site.essays if x.series == e.series), key=lambda x: (x.part or 99, x.date, x.slug))
+
+
+def part_label(site: Site, e: Essay) -> str:
+    parts = series_parts(site, e)
+    return f"Part {parts.index(e) + 1} of {len(parts)}" if len(parts) > 1 else ""
+
+
 def essay_card(site: Site, e: Essay, rp: str, icon: IconSet, *, variant: str = "", reveal: bool = True, data: bool = False, level: int = 3) -> str:
     cls = "card" + (f" card--{variant}" if variant else "")
     extra = ""
@@ -361,7 +373,7 @@ def essay_card(site: Site, e: Essay, rp: str, icon: IconSet, *, variant: str = "
         circles = "".join(f'<circle cx="260" cy="0" r="{r}"/>' for r in range(50, 400, 55))
         art = f'<div class="card__art" aria-hidden="true"><svg viewBox="0 0 260 260">{circles}</svg></div>'
     return f"""<a class="{cls}" href="{rp}{e.url}" data-slug="{esc(e.slug)}" data-hue="{site.hue[e.category]}" data-ehue="{site.ehue(e)}"{' data-reveal' if reveal else ''}{extra}>
-  {art}<span class="tag">{esc(e.category)}</span>
+  {art}<span class="tag">{esc(e.category)}{f' · {part_label(site, e)}' if part_label(site, e) else ''}</span>
   <h{level} class="card__title">{esc(e.title)}</h{level}>
   <p class="card__excerpt">{esc(e.excerpt)}</p>
   <div class="card__foot"><span>{_short_date(e.date)}{e.minutes} min read</span><span class="card__go">Read {icon('arrow-right')}</span></div>
@@ -979,6 +991,20 @@ def build_essay(site: Site, e: Essay) -> str:
         <summary>In this essay {icon('chevron-down')}</summary><ol>{items}</ol></details></nav>"""
 
     sub = f'<p class="essay-head__sub">{esc(e.subtitle)}</p>' if e.subtitle else ""
+    parts = series_parts(site, e)
+    series_html, series_end = "", ""
+    if len(parts) > 1:
+        items = []
+        for n, x in enumerate(parts, 1):
+            items.append(f"<li><strong>Part {n}: {esc(x.title)}</strong></li>" if x is e else f'<li><a href="{rp}{x.url}">Part {n}: {esc(x.title)}</a></li>')
+        rows = "".join(items)
+        series_html = f'''<nav class="series" aria-label="Parts of this series"><p class="series__label">{esc(part_label(site, e))} &middot; {esc(e.series)}</p><ol>{rows}</ol></nav>'''
+        later = parts[parts.index(e) + 1:]
+        if later:
+            series_end = f'<a class="series__next" href="{rp}{later[0].url}"><span class="postnav__dir">Next in this series{icon("arrow-right")}</span><span class="postnav__title">Part {parts.index(later[0]) + 1}: {esc(later[0].title)}</span></a>'''
+        else:
+            series_end = f'<a class="series__next" href="{rp}{parts[0].url}"><span class="postnav__dir">{icon("arrow-left")}Start of this series</span><span class="postnav__title">Part 1: {esc(parts[0].title)}</span></a>'''
+
     date_li = ""
     if e.date:
         date_li = f'<li>{icon("calendar")}<time datetime="{e.date}">{_fmt_date(e.date)}</time></li>'
@@ -1013,6 +1039,7 @@ def build_essay(site: Site, e: Essay) -> str:
   <a class="tag" href="{site.cat_href(rp, e.category)}" data-hue="{site.hue[e.category]}">{esc(e.category)}</a>
   <h1>{esc(e.title)}</h1>
   {sub}
+  {series_html}
   {topics_line}
   <ul class="essay-meta">
     <li>{icon('clock')}{e.minutes} min read</li>
@@ -1037,6 +1064,7 @@ def build_essay(site: Site, e: Essay) -> str:
 {e.body_html}
     </div>
     <div class="essay-end">
+      {series_end}
       <div class="share">
         <span class="share__label">Share this essay</span>
         <button type="button" class="icon-btn" data-share-native data-tip="Share" aria-label="Share">{icon('share')}</button>

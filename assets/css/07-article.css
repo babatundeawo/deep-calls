@@ -443,3 +443,43 @@
 .share .icon-btn:nth-last-child(-n + 2):focus-visible::after {
   transform: translate(0, 0);
 }
+
+/* ---- Series (parts of one work) ---- */
+.series {
+  margin-top: var(--space-md);
+  max-width: 40rem;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-raised);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+}
+
+.series__label {
+  margin: 0 0 var(--space-2xs);
+  font: 600 var(--step--2) var(--font-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+.series ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-family: var(--font-ui);
+}
+
+.series__next {
+  display: grid;
+  gap: var(--space-3xs, 0.25rem);
+  margin-bottom: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: var(--bg-raised);
+  border: var(--border-w) solid var(--line);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: inherit;
+}
+
+.series__next .postnav__title {
+  font-weight: 600;
+}
