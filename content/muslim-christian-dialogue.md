@@ -1,6 +1,8 @@
 ---
 title: Thirty Two Honest Questions Between a Muslim and a Christian
 subtitle: A drama in conversation
+series: Samuel and Ibrahim
+part: 1
 category: Hard Questions
 topics: Apologetics, Other faiths, Jesus, The cross, Scripture, Salvation
 verse: Yet do it with gentleness and respect.

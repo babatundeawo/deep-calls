@@ -17,6 +17,8 @@ verse_ref: John 3:16
 featured: 2
 date: 2026-10-01
 summary: A one or two sentence description for search results (optional)
+series: Name shared by every part of a multi part work (optional)
+part: 1
 ---
 
 Your essay text in Markdown.
@@ -26,6 +28,7 @@ Your essay text in Markdown.
 * `topics` are optional comma separated tags (three to six). They show on the essay, and readers can filter by them in the library.
 * `category` should match a name in `site.config.json`. A new name is added automatically. Set it yourself when you want to be sure: the automatic guess is only a best effort.
 * `featured` (1 to 6) places an essay in the home page's featured list. Leave it out otherwise.
+* `series` and `part` link the parts of one work. Give every part the same `series` name and its own `part` number: each page then shows Part 1 of 2 with links to the other parts, and the cards show it too.
 * `date` is optional. Use `YYYY-MM-DD`; it helps search engines.
 * Use `##` for section headings, and a line starting `— John 3:16` after a quote for a citation.
 

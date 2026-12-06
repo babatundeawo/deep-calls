@@ -51,6 +51,8 @@ class Essay:
     toc: list[tuple[str, str]] = field(default_factory=list)
     search_text: str = ""
     topics: list[str] = field(default_factory=list)
+    series: str = ""  # optional: essays sharing a series name are linked as parts
+    part: int = 0
 
     @property
     def url(self) -> str:
@@ -289,6 +291,8 @@ def load_essay(path: Path, config: dict | None = None, used_slugs: set[str] | No
         title=meta["title"],
         subtitle=meta.get("subtitle", ""),
         topics=[x.strip() for x in meta.get("topics", "").split(",") if x.strip()],
+        series=meta.get("series", "").strip(),
+        part=int(meta["part"]) if meta.get("part", "").isdigit() else 0,
         category=meta["category"],
         body_html=body,
         verse_html=verse_html,
@@ -302,7 +306,7 @@ def load_essay(path: Path, config: dict | None = None, used_slugs: set[str] | No
         toc=toc,
     )
     essay.search_text = fold(
-        " ".join([essay.title, essay.subtitle, essay.category, " ".join(essay.topics), excerpt, _plain(verse_ref_html), _plain(verse_html)])
+        " ".join([essay.title, essay.subtitle, essay.category, " ".join(essay.topics), essay.series, excerpt, _plain(verse_ref_html), _plain(verse_html)])
     )
     return essay
 
