@@ -2,7 +2,7 @@
 title: Questions Under a Harmattan Sky
 subtitle: A second drama in conversation
 series: Samuel and Ibrahim
-part: 2
+part: 3
 category: Hard Questions
 topics: Apologetics, Other faiths, Scripture, Truth, Jesus, Doubt
 verse: Test everything; hold fast what is good.

@@ -2,7 +2,7 @@
 title: The Question Under the Questions
 subtitle: A second drama in conversation, continued
 series: Samuel and Ibrahim
-part: 3
+part: 4
 category: Hard Questions
 topics: Apologetics, Other faiths, Truth, Jesus, Doubt, Salvation
 verse: And you will know the truth, and the truth will set you free.
