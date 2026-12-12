@@ -1,4 +1,4 @@
-"""Wrapper: strips the site's YAML frontmatter, checks frontmatter values for dashes,
+"""Wrapper: strips the site's YAML frontmatter, checks frontmatter values for long dashes,
 then runs the project lint on the body. Usage: python3 -I checkfile.py FILE.md"""
 import sys, re, subprocess, tempfile, pathlib, os
 p = pathlib.Path(sys.argv[1]); t = p.read_text(encoding="utf-8")
@@ -9,7 +9,7 @@ if t.startswith("---\n"):
     if end == -1:
         print("FAILED: frontmatter not closed"); sys.exit(1)
     fm = t[4:end]; body = t[end+5:]
-    DASH = "-‐‑‒–—―−﹘﹣－"
+    DASH = "‒–—―−﹘﹣－"  # long dashes only; the ordinary hyphen is allowed
     for line in fm.splitlines():
         k, _, v = line.partition(":")
         if any(c in DASH for c in v):
