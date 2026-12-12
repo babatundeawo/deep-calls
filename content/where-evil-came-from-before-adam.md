@@ -2,10 +2,10 @@
 title: Where Evil Came From Before Adam
 subtitle: The tempter in the garden, and where the question of origin stops
 category: Hard Questions
-topics: Apologetics, Spiritual warfare, Suffering, Scripture, The cross, Doubt
+topics: Apologetics, Spiritual warfare, Suffering, Scripture, The cross, Doubt, Hope, Providence
 verse: And God saw everything that he had made, and behold, it was very good.
 verse_ref: Genesis 1:31 (ESV)
-summary: If a tempter was already in the garden, did evil come before Adam, and where did it come from without God being its author? An honest answer from Scripture and Augustine, and what the cross does about it.
+summary: If a tempter was already in the garden, did evil come before Adam? An honest answer from Scripture and Augustine, and what the cross does about it.
 ---
 
 ## The Serpent Arrives Unannounced
@@ -56,11 +56,11 @@ Now the ripples. A stone thrown into a pond touches one spot, and the water carr
 
 I remember hearing a pastor tell of a schoolmate who was bullied through his school years and who died by suicide in his forties. I can't verify the account, and I'd distrust anyone who traced a death like that to a single cause, because it never has one. But the story stayed with me for what it says about speed. An act of cruelty can take ten seconds. What it leaves can take decades to surface. If any of that sounds like someone you know, or like you, please tell a person you trust this week, and see a doctor or counsellor if the weight won't lift.
 
-Greg Koukl, in a line the class handbook quotes, takes away the comfort of treating all this as other people's business.
+Greg Koukl, in a passage the class handbook quotes on page 33, takes away the comfort of treating all this as other people's business.
 
-> *"The discomforting reality is that evil deeds can never be isolated from the evil doer. Each one of us is guilty in some capacity, and we know it. That's the problem."*
+> *"The discomfiting reality is that evil deeds can never be isolated from the evil doer."*
 >
-> — Greg Koukl, quoted in Michigan School of Apologetics, Class Handbook (2026), p. 33
+> — Greg Koukl, "Where Was God?" (2014)
 
 I think that's right, and it matters for the argument. If evil starts in the will, then evil needs persons. It needs someone who can want, choose, and turn.
 
@@ -166,19 +166,21 @@ The handbook gives two answers on page 34. God has already done something about 
 
 Here is a thought experiment to test the sceptic's demand. The handbook sets one up on page 33: God hears our prayer and decides to end evil at midnight tonight. I'll finish it in my own words. The dictator goes at midnight, the armed robber, the abuser. Then the clock keeps running. What about the lie told over lunch, the grudge nursed for years, the cheque we quietly didn't mention? A God who ended evil at midnight would have to begin with the people asking him to. He would have to begin with us.
 
-Koukl puts the human habit well, in another line from the handbook.
+Koukl explains why our complaints are so lopsided, in the same article the handbook draws on.
 
-> *"We don't complain when evil makes us feel better, only when it makes us feel bad."*
+> *"Because we don't complain when evil makes us feel better, only when it makes us feel bad."*
 >
-> — Greg Koukl, quoted in Michigan School of Apologetics, Class Handbook (2026), p. 33
+> — Greg Koukl, "Where Was God?" (2014)
 
 That isn't a reason to stop asking. It is a reason to ask humbly, and to notice that the one who is patient with us has also acted.
+
+I'll concede something here, because it would be dishonest not to. Patience is easy to praise from a comfortable chair. For a mother who has waited years for justice over a child's death, "God is patient" can sound like an insult, and I wouldn't blame her for hearing it that way. All I can honestly offer is that the Bible never asks her to pretend. The psalmists shout at God, and Scripture keeps their shouting in the book. A faith that has room for that is not a faith that was built to avoid hard questions, and neither the delay nor her anger has put her outside his reach.
 
 ## Sitting With People Who Are Hurting
 
 Everything so far has been argument, and an argument is a poor thing to carry to a hospital bed. Anyone who has been to a Nigerian burial or stood in a hospital corridor knows that the first people through the door are often the ones with explanations. They mean well. They say it was God's will, or that everything happens for a reason, or that somebody in the family must have missed something in prayer. I have never seen one of those sentences help.
 
-Job's friends are the standing warning. When they first came to him they sat on the ground beside him for seven days and seven nights without a word, because they saw how great his suffering was (Job 2:13), and that silence was the best thing they did. Then they began to explain him, and in the end God told them they had not spoken rightly about him (Job 42:7).
+Job's friends are the standing warning. At first they did the right thing: "they sat with him on the ground seven days and seven nights, and no one spoke a word to him" (Job 2:13, ESV), and that silence was the best thing they did. Then they began to explain him, and in the end God told Eliphaz, "My anger burns against you and against your two friends" (Job 42:7, ESV), because they had not spoken rightly about him.
 
 So whatever the doctrine of evil has to say, it is for the thinking hours and not for the hour of the funeral. Sit first. Bring food. When the question comes, and it will come, you can say honestly that you don't know the reason for this particular loss, and that the God who raised Jesus from the dead has not walked away from the person who is crying. Weeks later the argument may be welcome. On the day itself, a person needs somebody next to them.
 
@@ -202,19 +204,25 @@ The cross is where that sentence was carried out, and it is worth slowing down t
 
 ## The Exchange at the Cross
 
-A will that can't turn itself round needs more than good advice, because evil is also a debt. Koukl's line a few pages back said as much: each of us is guilty, and we know it. So what God does about evil has two sides. He has to deal with the guilt, and he has to renew the will. The first is what theologians mean by substitution, and Paul puts it as plainly as anyone has.
+A will that can't turn itself round needs more than good advice, because evil is also a debt. Koukl's point a few pages back said as much: evil deeds can't be separated from the one who does them, and that includes us. So what God does about evil has two sides. He has to deal with the guilt, and he has to renew the will. The first is what theologians mean by substitution, and Paul puts it as plainly as anyone has.
 
 > *"For our sake he made him to be sin who knew no sin, so that in him we might become the righteousness of God."*
 >
 > — 2 Corinthians 5:21 (ESV)
 
-Notice whose sin is whose. The one who knew no sin is made to be sin, and the people who are full of it are given a righteousness that isn't theirs. Isaiah saw the outline of it centuries earlier, when he wrote of the suffering servant that "he was pierced for our transgressions" (Isaiah 53:5, ESV). The word doing the work in that sentence is "for." Jesus was more than a good man killed by a frightened empire, and more than an example to admire from a safe distance. He stood where the guilty stand and took what the guilty were owed.
+Notice whose sin is whose. The one who knew no sin is made to be sin, and the people who are full of it are given a righteousness that isn't theirs. Isaiah saw the outline of it centuries earlier, when he wrote of the suffering servant, "But he was pierced for our transgressions; he was crushed for our iniquities" (Isaiah 53:5, ESV). The word doing the work in that sentence is "for." Jesus was more than a good man killed by a frightened empire, and more than an example to admire from a safe distance. He stood where the guilty stand and took what the guilty were owed.
 
 Picture a student at a university bursar's office who has just been told his fees are unpaid and that he can't sit the exam. A stranger walks to the counter and settles the account, and the student leaves with a receipt for a debt he never cleared. The picture limps, as all pictures do, because the stranger at the counter doesn't die for him. But the receipt is the right thing to hold in your mind, since what the cross hands us is a receipt and not a job description.
 
-Ephesians 2 goes straight on from the verses I quoted to say that this salvation is by grace, through faith, and that it isn't our own doing. That closes the door on a whole shelf of products. No prayer point, however well formatted, buys it, and no seed, however large, speeds up the delivery. A will that was dead has been given life, and the one who gave it doesn't send an invoice.
+Ephesians 2 goes straight on from the verses I quoted: "For by grace you have been saved through faith" (Ephesians 2:8, ESV). Paul adds that it is God's gift and no result of works, so that nobody can boast. That closes the door on a whole shelf of products. No prayer point, however well formatted, buys it, and no seed, however large, speeds up the delivery. A will that was dead has been given life, and the one who gave it doesn't send an invoice.
 
-There is a victory in all this as well. Paul says Christ disarmed the rulers and authorities and made a public spectacle of them by the cross (Colossians 2:15), and John says the Son of God appeared to destroy the devil's works. The tempter who arrived unannounced in Genesis 3 has been, in the language of the New Testament, defeated by the very thing he thought would finish the story.
+There is a victory in all this as well. Paul says of the cross:
+
+> *"He disarmed the rulers and authorities and put them to open shame, by triumphing over them in him."*
+>
+> — Colossians 2:15 (ESV)
+
+John says the same from another angle: "The reason the Son of God appeared was to destroy the works of the devil" (1 John 3:8, ESV). The tempter who arrived unannounced in Genesis 3 has been, in the language of the New Testament, defeated by the very thing he thought would finish the story.
 
 ## What Is Still Coming
 
@@ -224,7 +232,7 @@ The handbook's session on whether God is good, if evil exists, ends on a line fr
 
 > *"Our dilemma should not be why God allows evil. Instead, our wonder should be why He would pay such an incredible price to rescue us at all when we have rebelled so completely against Him."*
 >
-> — Greg Koukl, quoted in Michigan School of Apologetics, Class Handbook (2026), p. 34
+> — Greg Koukl, "Where Was God?" (2014)
 
 If the problem of evil is the reason you've stayed at arm's length from God, I won't tell you the question is small. I'd ask you to bring it, whole, to the cross, and see whether the God you're questioning has already stood where you're standing. If you're a believer who has been pointing at everyone else's pot, try Mark 7 slowly this week, and then Ephesians 2. And if you want to argue with me, write. I'd rather argue with you than lose you.
 
@@ -238,8 +246,11 @@ If the problem of evil is the reason you've stayed at arm's length from God, I w
 * **Genesis 1:31 (ESV).** God's verdict that his creation was very good; evil is no part of the original stock.
 * **Genesis 3:1 (ESV).** The serpent appears without introduction and opens with a question about God's word.
 * **Genesis 3:4 to 6 (ESV).** The denial and the promise, and the woman's seeing, wanting and taking; the case study for the sequence in James 1.
+* **Genesis 3:12 (ESV).** Adam's answer to God, shifting the blame; cited in summary only.
 * **Genesis 3:15 (ESV).** The first announcement of the remedy, in the same chapter as the temptation.
 * **2 Peter 3:9 (ESV).** God's patience as the reason for delay; quoted in part and summarised in part.
+* **Job 2:13 (ESV).** Job's friends sit with him in silence; the first clause is quoted.
+* **Job 42:7 (ESV).** God's anger at the friends for speaking wrongly of him; the opening clause is quoted.
 * **Matthew 12:34 (ESV).** The mouth speaks from the abundance of the heart; evil acts come from within.
 * **Mark 7:21 to 23 (ESV).** Jesus locates defilement in the heart, the anchor of the case that evil begins inside.
 * **Luke 22:42 (ESV).** Christ's submission to the Father's will, set against rebellion as "my will, not yours."
@@ -247,8 +258,13 @@ If the problem of evil is the reason you've stayed at arm's length from God, I w
 * **John 9:2 to 3 (ESV).** Jesus refuses to trace a particular affliction to a particular sin; limits the claim about disasters.
 * **Romans 5:12 (ESV).** Sin's entrance into the human world through Adam; distinguished from the origin of evil.
 * **Romans 8:20 to 22 (ESV).** Creation's subjection to futility and its groaning; the wider reach of evil's effects.
+* **2 Corinthians 5:21 (ESV).** Christ made sin for us; the heart of substitutionary atonement.
+* **Isaiah 53:5 (ESV).** The suffering servant pierced for our transgressions; the first two clauses are quoted.
 * **Ephesians 2:4 to 5 (ESV).** God makes dead people alive in Christ; the remedy that reaches the will.
-* **1 Peter 1:14 and 4:2 (NIV, as printed in the class handbook, p. 35).** Peter's evil desires set against the will of God.
+* **Ephesians 2:8 (ESV).** Salvation by grace through faith; the first sentence is quoted and the rest of verses 8 to 9 is summarised.
+* **Colossians 2:15 (ESV).** Christ's victory over the rulers and authorities.
+* **1 John 3:8 (ESV).** The devil has been sinning from the beginning, and the Son of God appeared to destroy his works; both sentences are quoted.
+* **1 Peter 1:14 and 4:2 (NIV).** Peter's evil desires set against the will of God; wording confirmed against the NIV text online and matching the class handbook, p. 35.
 * **1 Peter 2:11 (ESV).** Passions that wage war against the soul; the fight is inside.
 * **James 1:14 to 15 (ESV).** The sequence from desire to sin to death.
 * **Jude 6 (ESV).** Angels who left their proper place; evidence of rebellion among spiritual beings.
@@ -258,10 +274,13 @@ If the problem of evil is the reason you've stayed at arm's length from God, I w
 
 * Augustine. (n.d.). *The city of God* (M. Dods, Trans.), Book XII, Chapters 7 and 8. Logos Virtual Library. https://logoslibrary.org/augustine/city/1207.html and https://www.logoslibrary.org/augustine/city/1208.html
 * Augustine. (n.d.). *The confessions of St. Augustin in thirteen books* (J. G. Pilkington, Trans.), Book VII, Chapters 3 and 16. Bibliothek der Kirchenväter. https://bkv.unifr.ch/works/cpl-251/versions/the-confessions-of-st-augustin-in-thirteen-books/divisions/112
+* Koukl, G. (2014, February 26). *Where was God?* Stand to Reason. https://www.str.org/w/where-was-god-
 * Lewis, C. S. (1952). *Mere Christianity*. Geoffrey Bles.
-* Michigan School of Apologetics. (2026). *Class handbook: Global apologetics on Zoom* (October 14, 2026 version) [Course handbook]. The Michigan School of Apologetics. https://www.michigansoa.org (Pages 6, 31, 32, 33, 34 and 35 are drawn on. The Koukl quotations are cited as printed on pages 33 and 34, which do not name their original source, and the moral argument on page 32 is described there as modified from William Lane Craig's.)
+* Michigan School of Apologetics. (2026). *Class handbook: Global apologetics on Zoom* (October 14, 2026 version) [Course handbook]. The Michigan School of Apologetics. https://www.michigansoa.org (Pages 6, 31, 32, 33, 34 and 35 are drawn on. The Koukl passages on pages 33 and 34 are quoted from his original article (listed above), checked against the Stand to Reason page, because the handbook does not name its source; the moral argument on page 32 is described there as modified from William Lane Craig's.)
+
+* Nicene Creed. (381). In the form commonly confessed by the churches (the Niceno-Constantinopolitan Creed); cited in summary only, as confessing the Father as maker of all things seen and unseen.
 
 ### Translation Notices
 
-* Scripture quotations marked ESV are from the ESV® Bible (The Holy Bible, English Standard Version®), copyright © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.
+* Scripture quotations marked ESV are from the ESV® Bible (The Holy Bible, English Standard Version®), copyright © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved. ESV Text Edition: 2025.
 * Scripture quotations marked NIV are taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.® Used by permission. All rights reserved worldwide.
