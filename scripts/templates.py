@@ -1119,6 +1119,7 @@ def build_essay(site: Site, e: Essay) -> str:
         rp=rp,
         current="library",
         body=body,
+        body_class="essay-page",
         icon=icon,
         scripts=["article", "notes", "comments"] if comments_section(site, e) else ["article"],
         og_image=f"assets/og/{e.slug}.png",

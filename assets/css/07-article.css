@@ -483,3 +483,36 @@
 .series__next .postnav__title {
   font-weight: 600;
 }
+
+/* ---- Wide screens: let the page use the room ---- */
+.essay-page {
+  --container: clamp(76rem, 94vw, 104rem);
+}
+
+@media (min-width: 72rem) {
+  .prose {
+    --read-size: calc(clamp(1.15rem, 0.9rem + 0.55vw, 1.4rem) * var(--ts, 1));
+    max-width: 38em;
+  }
+
+  .essay-end {
+    max-width: min(100%, 52rem);
+  }
+}
+
+/* From 1440px the text sits in the middle, with the contents rail balanced by an equal margin. */
+@media (min-width: 90rem) {
+  .essay-layout {
+    grid-template-columns: 14rem minmax(0, 1fr) 14rem;
+  }
+
+  .essay-layout > div {
+    grid-column: 2;
+    min-width: 0;
+  }
+
+  .essay-layout .prose,
+  .essay-layout .essay-end {
+    margin-inline: auto;
+  }
+}
