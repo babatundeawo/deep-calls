@@ -76,20 +76,21 @@ class Site:
         self.version = version
         self.has_dates = any(e.date for e in essays)
 
-        # Blog order: newest first. Parts of one series stay together, in part order, and the
-        # whole series sits where its newest part falls. Other ties fall back to A to Z.
+        # Blog order: newest first. Parts of one series stay together, and the whole series sits
+        # where its newest part falls. Newest first runs the parts backwards (the last part written
+        # comes first); oldest first runs them forwards. Other ties fall back to A to Z.
         latest_part = {}
         for e in essays:
             if e.series:
                 latest_part[e.series] = max(latest_part.get(e.series, ""), e.date)
         group_date = lambda e: latest_part[e.series] if e.series else e.date
         group_name = lambda e: (e.series if e.series else e.title).lower()
-        by_title = sorted(essays, key=lambda e: (group_name(e), e.part or 0, e.title.lower()))
-        self.essays = sorted(by_title, key=group_date, reverse=True)
+        forward = sorted(essays, key=lambda e: (group_name(e), e.part or 0, e.title.lower()))
+        backward = sorted(essays, key=lambda e: (group_name(e), -(e.part or 0), e.title.lower()))
+        self.essays = sorted(backward, key=group_date, reverse=True)
         # Positions used by the library's "Newest first" and "Oldest first" sorting.
         self.rank_new = {e.slug: i for i, e in enumerate(self.essays)}
-        oldest = sorted(by_title, key=group_date)
-        self.rank_old = {e.slug: i for i, e in enumerate(oldest)}
+        self.rank_old = {e.slug: i for i, e in enumerate(sorted(forward, key=group_date))}
         self.by_slug = {e.slug: e for e in self.essays}
         self.featured = sorted((e for e in self.essays if e.featured), key=lambda e: e.featured)
 
