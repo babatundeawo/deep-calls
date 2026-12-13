@@ -18,8 +18,9 @@
   const empty = document.querySelector("[data-empty]");
   
   const sorters = {
-    oldest: (a, b) => (a.dataset.date || "").localeCompare(b.dataset.date || "") || a.dataset.title.localeCompare(b.dataset.title),
-    newest: (a, b) => (b.dataset.date || "").localeCompare(a.dataset.date || "") || a.dataset.title.localeCompare(b.dataset.title),
+    // The build puts parts of a series together, in order, so these follow its ranking.
+    oldest: (a, b) => Number(a.dataset.old) - Number(b.dataset.old),
+    newest: (a, b) => Number(a.dataset.new) - Number(b.dataset.new),
     quick: (a, b) => Number(a.dataset.min) - Number(b.dataset.min) || a.dataset.title.localeCompare(b.dataset.title),
     long: (a, b) => Number(b.dataset.min) - Number(a.dataset.min) || a.dataset.title.localeCompare(b.dataset.title),
     az: (a, b) => a.dataset.title.localeCompare(b.dataset.title),
