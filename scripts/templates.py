@@ -76,9 +76,20 @@ class Site:
         self.version = version
         self.has_dates = any(e.date for e in essays)
 
-        # Blog order: newest first. Essays added on the same day fall back to A to Z.
-        by_title = sorted(essays, key=lambda e: e.title.lower())
-        self.essays = sorted(by_title, key=lambda e: e.date, reverse=True)
+        # Blog order: newest first. Parts of one series stay together, in part order, and the
+        # whole series sits where its newest part falls. Other ties fall back to A to Z.
+        latest_part = {}
+        for e in essays:
+            if e.series:
+                latest_part[e.series] = max(latest_part.get(e.series, ""), e.date)
+        group_date = lambda e: latest_part[e.series] if e.series else e.date
+        group_name = lambda e: (e.series if e.series else e.title).lower()
+        by_title = sorted(essays, key=lambda e: (group_name(e), e.part or 0, e.title.lower()))
+        self.essays = sorted(by_title, key=group_date, reverse=True)
+        # Positions used by the library's "Newest first" and "Oldest first" sorting.
+        self.rank_new = {e.slug: i for i, e in enumerate(self.essays)}
+        oldest = sorted(by_title, key=group_date)
+        self.rank_old = {e.slug: i for i, e in enumerate(oldest)}
         self.by_slug = {e.slug: e for e in self.essays}
         self.featured = sorted((e for e in self.essays if e.featured), key=lambda e: e.featured)
 
@@ -367,6 +378,7 @@ def essay_card(site: Site, e: Essay, rp: str, icon: IconSet, *, variant: str = "
             f' data-essay data-cat="{esc(e.category)}" data-hay="{esc(e.search_text)}"'
             f' data-title="{esc(e.title)}" data-min="{e.minutes}" data-featured="{1 if e.featured else 0}"'
             f' data-date="{esc(e.date)}" data-topics="{esc("|".join(e.topics))}"'
+            f' data-new="{site.rank_new[e.slug]}" data-old="{site.rank_old[e.slug]}"'
         )
     art = ""
     if variant == "feature":
@@ -1014,9 +1026,11 @@ def build_essay(site: Site, e: Essay) -> str:
         epigraph = f'<figure class="epigraph"><blockquote><p>&ldquo;{e.verse_html}&rdquo;</p></blockquote>{cite}</figure>'
 
     more_cards = "".join(essay_card(site, x, rp, icon) for x in related(site, e))
-    i = site.essays.index(e)
-    newer = site.essays[i - 1] if i > 0 else None
-    older = site.essays[i + 1] if i + 1 < len(site.essays) else None
+    # Other parts of the same series are reached through the series box, so Newer and Older skip them.
+    flow = [x for x in site.essays if x is e or not (e.series and x.series == e.series)]
+    i = flow.index(e)
+    newer = flow[i - 1] if i > 0 else None
+    older = flow[i + 1] if i + 1 < len(flow) else None
     pn = ""
     if newer:
         pn += f'<a class="postnav__link postnav__link--newer" href="{rp}{newer.url}"><span class="postnav__dir">{icon("arrow-left")}Newer</span><span class="postnav__title">{esc(newer.title)}</span></a>'
