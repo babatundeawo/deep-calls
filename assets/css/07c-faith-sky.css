@@ -1,0 +1,119 @@
+/* ==========================================================================
+   Floating 3D faith objects: decorative, behind the page, never clickable
+   ========================================================================== */
+
+body {
+  background: transparent; /* html paints the page, so the objects show through */
+}
+
+.faith-sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  perspective: 900px;
+}
+
+.faith-sky__item {
+  position: absolute;
+  height: auto;
+  opacity: 0.16;
+  filter: drop-shadow(0 18px 18px rgb(15 36 39 / 0.3));
+}
+
+:root[data-theme="dark"] .faith-sky__item {
+  opacity: 0.12;
+}
+
+.faith-sky__item--1 {
+  left: 4%;
+  top: 9%;
+  width: clamp(4.5rem, 8.2vw, 11.2rem);
+  animation: faith-float 19s ease-in-out 0s infinite alternate;
+}
+
+.faith-sky__item--2 {
+  left: 78%;
+  top: 6%;
+  width: clamp(5.4rem, 9.9vw, 13.5rem);
+  animation: faith-float 23s ease-in-out -6s infinite alternate;
+}
+
+.faith-sky__item--3 {
+  left: 62%;
+  top: 30%;
+  width: clamp(3.9rem, 7.2vw, 9.8rem);
+  animation: faith-float 21s ease-in-out -11s infinite alternate;
+}
+
+.faith-sky__item--4 {
+  left: 8%;
+  top: 42%;
+  width: clamp(4.8rem, 8.8vw, 12.0rem);
+  animation: faith-float 26s ease-in-out -3s infinite alternate;
+}
+
+.faith-sky__item--5 {
+  left: 84%;
+  top: 52%;
+  width: clamp(4.2rem, 7.7vw, 10.5rem);
+  animation: faith-float 20s ease-in-out -14s infinite alternate;
+}
+
+.faith-sky__item--6 {
+  left: 30%;
+  top: 66%;
+  width: clamp(3.6rem, 6.6vw, 9.0rem);
+  animation: faith-float 24s ease-in-out -8s infinite alternate;
+}
+
+.faith-sky__item--7 {
+  left: 70%;
+  top: 76%;
+  width: clamp(5.1rem, 9.4vw, 12.8rem);
+  animation: faith-float 27s ease-in-out -17s infinite alternate;
+}
+
+.faith-sky__item--8 {
+  left: 14%;
+  top: 82%;
+  width: clamp(3.9rem, 7.2vw, 9.8rem);
+  animation: faith-float 22s ease-in-out -12s infinite alternate;
+}
+
+.faith-sky__item--9 {
+  left: 44%;
+  top: 12%;
+  width: clamp(3.0rem, 5.5vw, 7.5rem);
+  animation: faith-float 25s ease-in-out -5s infinite alternate;
+}
+
+@keyframes faith-float {
+  from {
+    transform: translate3d(0, -14px, 0) rotateY(-32deg) rotateX(8deg) rotate(-7deg);
+  }
+  to {
+    transform: translate3d(10px, 22px, 0) rotateY(32deg) rotateX(-8deg) rotate(7deg);
+  }
+}
+
+/* Fewer objects on narrow screens so the text stays calm. */
+@media (max-width: 40rem) {
+  .faith-sky__item {
+    opacity: 0.12;
+  }
+
+  .faith-sky__item--3,
+  .faith-sky__item--6,
+  .faith-sky__item--9 {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faith-sky__item {
+    animation: none;
+    transform: rotateY(-20deg);
+  }
+}

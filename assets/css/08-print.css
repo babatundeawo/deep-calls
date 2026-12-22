@@ -3,6 +3,10 @@
    ========================================================================== */
 
 @media print {
+  .faith-sky {
+    display: none;
+  }
+
   :root,
   :root[data-theme="dark"] {
     --bg: #fff;

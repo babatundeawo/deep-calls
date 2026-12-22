@@ -60,11 +60,6 @@
     });
   }
 
-  // Follow the operating system until the reader makes an explicit choice.
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (event) => {
-    if (!store.get(THEME_KEY)) setTheme(event.matches ? "dark" : "light");
-  });
-
   /* ---- Header: blur and shrink once the page scrolls ---- */
   const header = document.querySelector(".site-header");
   if (header) {

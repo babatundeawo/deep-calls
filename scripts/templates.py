@@ -27,7 +27,7 @@ from icons import IconSet
 THEME_INIT = (
     "(function(){var d=document.documentElement;d.className=d.className.replace('no-js','js');"
     "try{var t=localStorage.getItem('deepcalls-theme');"
-    "if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}"
+    "if(t!=='dark'){t='light'}"
     "d.setAttribute('data-theme',t)}catch(e){d.setAttribute('data-theme','light')}})();"
 )
 THEME_INIT_HASH = "sha256-" + base64.b64encode(hashlib.sha256(THEME_INIT.encode()).digest()).decode()
@@ -257,8 +257,7 @@ def head(
 <meta http-equiv="Content-Security-Policy" content="{esc(CSP)}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f6f4ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#061a1c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{esc(site.name)}">
 <meta property="og:locale" content="{esc(site.cfg['locale'])}">
@@ -326,7 +325,12 @@ def page(
         noindex=noindex,
         schema=schema,
     )
-    body_html = f"""<a class="skip-link" href="#main">Skip to content</a>
+    sky = "".join(
+        f'<img class="faith-sky__item faith-sky__item--{i}" src="{rp}assets/faith/{name}.svg?v={site.version}" alt="" width="224" height="228">'
+        for i, name in enumerate(["cross", "bible", "dove", "chalice", "fish", "lamp", "crown", "dove", "cross"], 1)
+    )
+    body_html = f"""<div class="faith-sky" aria-hidden="true">{sky}</div>
+<a class="skip-link" href="#main">Skip to content</a>
 {header_html}
 <main id="main" tabindex="-1">
 {body}

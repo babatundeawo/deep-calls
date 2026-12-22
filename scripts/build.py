@@ -52,6 +52,7 @@ def build_assets() -> str:
         digest.update(out.encode())
 
     shutil.copytree(ASSETS / "fonts", DIST / "assets" / "fonts")
+    shutil.copytree(ASSETS / "faith", DIST / "assets" / "faith")
     return digest.hexdigest()[:8]
 
 
