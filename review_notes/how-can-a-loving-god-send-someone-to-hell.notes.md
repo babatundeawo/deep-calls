@@ -28,3 +28,10 @@ Alternative title: Does a Loving God Send People to Hell?
 * Catechism 1030 to 1031 on purgatory is paraphrased from memory; 1033, 1035, 1037 were confirmed on vatican.va. Hedging: 2 Maccabees point is from memory.
 * Kato's "groping in complete darkness without Christ" is quoted via Place for Truth, citing his "The Gospel, Cultural Context, and Religious Syncretism" p. 1216.
 * Translation notice: confirm current Crossway wording.
+
+## Update, 22 December 2026
+Added from the owner's new draft: God's unchanging nature (Malachi 3:6, Hebrews 13:8), creation's order and gravity (Hebrews 1:3), sin as rebellion (Romans 3:23), the judge and his own child, Romans 3:25 to 26, the rescue net and its refusal, the forgive-your-enemies question, and the closing reframe.
+
+* The draft's man deciding to jump was recast as a reckless fall, so the image cannot be read as suicide.
+* The answer on why God asks us to forgive (Romans 5:10, Romans 12:19) goes beyond the draft, which raised the question without answering it directly. Confirm it says what you mean.
+* New quotations are KJV. Malachi 3:6, Romans 3:25 to 26 and Romans 5:10 were checked online; Romans 3:23, Romans 12:19, Hebrews 1:3, Hebrews 13:8 and John 14:6 are from memory.

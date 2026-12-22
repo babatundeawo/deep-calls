@@ -41,6 +41,28 @@ And the Bible is clear that God himself does not enjoy the subject. Through the 
 
 Paul says the same of God's desire in a letter to Timothy, that he "desires all people to be saved and to come to the knowledge of the truth" (1 Timothy 2:3 to 4, ESV). Whatever hell is, it is not the outcome God is working toward. Any account of it that makes him eager is wrong before it begins.
 
+## The God Who Does Not Shift
+
+Before we ask what God does with sinners, we had better ask who he is, because most quarrels about hell are quarrels about that. God is more than a very powerful being who happens to have made the universe and now has opinions about it. Truth, holiness, justice and love aren't garments he puts on in the morning and takes off when the mood changes. They are what he is.
+
+> *"For I am the LORD, I change not; therefore ye sons of Jacob are not consumed."*
+> — Malachi 3:6 (KJV)
+
+Notice where that sentence lands. We might expect God's refusal to change to be bad news for sinners, and Malachi gives it as the reason they are still alive. A god of moods could have finished with Jacob's children on any bad afternoon. The Letter to the Hebrews says of the Son that he is "the same yesterday, and to day, and for ever" (Hebrews 13:8, KJV). He will not wake up tomorrow and decide that lying is now a virtue, or that the widow's stolen land is no longer his concern.
+
+We live by this kind of steadiness without thinking about it. The mango drops today for the same reason it dropped in your grandfather's compound. Gravity doesn't excuse some people and catch others. If the forces that hold matter together began to change their minds on alternate days, nobody would be around to complain. Hebrews describes the Son as "upholding all things by the word of his power" (Hebrews 1:3, KJV), so the world did not merely start with him. It carries on because he does.
+
+The same God has given the world a moral order, and his commands about truth and justice come out of his own character. They aren't house rules invented to spoil our fun. I would not push the comparison with gravity too far. Gravity can't pity anyone and has never forgiven a soul, while God does both. But neither of them can be talked into pretending.
+
+## Sin Is More Than a Mistake
+
+That changes what we mean by sin. We like the word "mistake", which is what you make with a phone number. Sin in the Bible is rebellion: a creature setting itself against the authority and the goodness of the one who made it and keeps it breathing. Paul leaves nobody outside.
+
+> *"For all have sinned, and come short of the glory of God."*
+> — Romans 3:23 (KJV)
+
+Picture a man working on the roof of a twenty-storey block who unclips his harness and strolls along the edge because the strap was limiting his freedom. If he slips, gravity has not turned wicked. It hasn't even changed. He set himself against the way things are, and the way things are did not move out of his path. Rebellion against God is like that, with one large difference: we are dealing with a person, who warns us, grieves over us and, as we shall see, comes after us.
+
 ## Who Does the Sending
 
 Look again at the verb in the question. When you send a child to the shop for groundnuts, you are the one acting and the child is the one acted upon. A letter has no say in whether it reaches Lagos. If hell works like that, with God choosing names and posting people to it, the outrage is justified, and I would share it.
@@ -103,7 +125,7 @@ The American author Edward Fudge made the case at book length in *The Fire That 
 
 ## The Hope That All Will Be Saved
 
-The third is universalism, the belief that in the end all will be saved. It comes in two forms, and they are not the same. One says that every religion leads to God, so that nobody can really be lost. Christians of every stripe reject that, and the Nigerian theologian Byang Kato, writing in the 1970s, rejected it with particular force when it appeared in the form of the claim that African traditional religions were already a road to salvation. He believed in the real knowledge of God in African hearts, and held that traditional religions "highlight the cry of the human heart, but the solution lies elsewhere". Kato, born in Kwoi in 1936 and dead by drowning in Mombasa at thirty nine, spoke of a continent "groping in complete darkness without Christ". You may find his language hard. It was not hostile. It was the language of a man who thought the stakes were eternal.
+The third is universalism, the belief that in the end all will be saved. It comes in two forms, and they are not the same. One says that every religion leads to God, so that nobody can really be lost. Christians of every stripe reject that, and the Nigerian theologian Byang Kato, writing in the 1970s, rejected it with particular force when it appeared in the form of the claim that African traditional religions were already a road to salvation. He believed in the real knowledge of God in African hearts, and held that traditional religions "highlight the cry of the human heart, but the solution lies elsewhere". Kato, born in Kwoi in 1936 and dead by drowning in Mombasa at thirty-nine, spoke of a continent "groping in complete darkness without Christ". You may find his language hard. It was not hostile. It was the language of a man who thought the stakes were eternal.
 
 The second form is the one a thoughtful Christian actually holds, which is that through Christ, in the end, God will bring everyone home. Origen held a version of this, and Gregory of Nyssa after him. The philosopher and theologian David Bentley Hart argued it with great force in *That All Shall Be Saved* in 2019. Its best texts speak of God's wish for everyone, and of the reach of what Christ has done.
 
@@ -135,14 +157,39 @@ Across all these views, the Bible's answer begins with the seriousness of the de
 
 Wages are earned, and a gift is given. A Nigerian reader may find the point easier than the Western secular one does. In our experience a wrong is never private. It is a rupture in a family or a community, and the elders do not simply declare that it never happened. They call a meeting. They ask what is owed and to whom. A village that shrugs at a killing has not become merciful, only unsafe. We know in our bones that the butcher and the saint cannot be treated alike, and that when the courts and the police fail us, as they too often do, we do not conclude that justice is a mistake. We conclude that there is not enough of it.
 
+Then why can't God simply overlook it? Imagine a judge whose own son has done something terrible, and the family of the victim is sitting in the second row. The judge loves the boy, so he declares him innocent and goes home for lunch. We would not call that love winning. We would call it the worst day that court ever had. Now imagine a different judge, so devoted to punishment that there is no room in him for mercy, or for any way back. Nobody wants to stand before that one either. God is neither of these men. He won't say that evil did not happen, and he takes no delight in destroying the person who did it.
+
 The Christian claim is that the cross is where the debt was paid by someone else. Paul puts the image in a courtroom.
 
 > *"By canceling the record of debt that stood against us with its legal demands. This he set aside, nailing it to the cross."*
 > — Colossians 2:14 (ESV)
 
+Romans 3 says why it had to be a cross and could not be a wave of the hand. God set Christ forth, Paul writes, to declare his righteousness, "that he might be just, and the justifier of him which believeth in Jesus" (Romans 3:25 to 26, KJV). Both halves matter. He remains just, and he declares the guilty person righteous.
+
 The record existed. Paul does not pretend that nothing was owed. What the cross accomplished was the full satisfaction of justice, by the one person who could afford it. A payment made for you, though, can still be refused. You can walk past the creditor's office every day insisting you owe nothing, and the account will go on standing as it did. Faith is the plain business of receiving what has been paid. Hell, in this picture, is a tragedy and not a triumph, and the tragedy is that the refusal was real and the alternative was on the table all along.
 
 I should say honestly that this explains the shape of the thing better than it settles every case. It speaks to those who knew about the payment and declined. It says very little about those who never heard of it, and I will come to them.
+
+## The Net Beneath the Fall
+
+Go back to the man on the roof. Suppose that before he ever stepped to the edge, someone had rigged a strong net below. The net does not abolish gravity, and it doesn't mean the drop was imaginary. Its whole value lies in the drop being real. That is something like what God has done in Jesus Christ. He did not repeal his righteousness in order to save us. He made a way of rescue that honours it.
+
+The picture is too small in one place. A net costs a little rope, and this rescue cost the Son. At the cross sin was shown to be as serious as God had always said it was, and his love was shown to be greater than anyone had dared to hope.
+
+Now suppose the man is told about the net, looks down at it, takes it as an insult to his skill, and moves round to the side of the building where nothing hangs. His low opinion of nets does nothing to the height. John says that whoever believes in the Son should not perish, and in the same breath that whoever does not believe is condemned already. The offer is real and so is the drop.
+
+## Why God Tells Us to Forgive
+
+Somebody will push back here, and the push is a good one. God tells us to forgive the people who wrong us, to love our enemies and pray for them. Why, then, does he send his own enemies to hell? Is there one rule for us and another for him?
+
+Look first at what he has done with his enemies. Paul counts us among them.
+
+> *"For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life."*
+> — Romans 5:10 (KJV)
+
+He did not wait for them to become pleasant. He moved first, at his own expense, which is more than he has ever asked of us. But forgiveness offered and forgiveness received are two different things, as anyone knows who has tried to make peace with a relative who insists there was never any quarrel. You may lay down your anger completely and still be unable to share a table with a man who will not come to it.
+
+And when God tells us to leave off revenge, he gives a reason: "Vengeance is mine; I will repay, saith the Lord" (Romans 12:19, KJV). We are to let it go because judging belongs to someone who sees the whole matter, which we never do. That command does not say the wrong will never be weighed. It says we are the wrong people to weigh it. A woman who has been badly hurt can stop plotting and leave the verdict with God, and nobody should tell her that doing so means it did not matter.
 
 ## Freedom and the Locked Door
 
@@ -177,6 +224,8 @@ If you are the young woman at the gate, don't hurry yourself. Ask the question a
 
 If you are the one with the folded arms, I have a smaller request. Before you decide what sort of God sends people to hell, read the Gospel of John from the first page to the last, in one sitting, with your question in your pocket. Watch what the man who spoke most seriously about judgement actually does with his time, and who he spends it with, and where he ends up. Then come back and tell me whether the God you were accusing looks like the one in the book.
 
+To both of you I would add one thing. We keep asking why a loving God would let anyone be lost, and it is a fair question. Ask the other one as well. Why would a holy God go to such lengths to rescue people who had rebelled against him? He did not stop being God in order to save us, and he does not ask us to save ourselves. He asks us to take what has already been done. Jesus said, "I am the way, the truth, and the life: no man cometh unto the Father, but by me" (John 14:6, KJV). The door he is describing is still open.
+
 ***
 
 ## References
@@ -185,6 +234,7 @@ If you are the one with the folded arms, I have a smaller request. Before you de
 
 * **Genesis 18:25 (ESV).** Abraham's question to God over Sodom, used as a model of how to ask about judgement without accusing or presuming.
 * **Jeremiah 7:31 to 32 (ESV).** Background to Gehenna as the Valley of Hinnom, a place of child sacrifice and announced judgement; named, not quoted.
+* **Malachi 3:6 (KJV).** God does not change, and this is why Jacob's children are not consumed.
 * **Ezekiel 18:23 (ESV).** God's own statement that he takes no pleasure in the death of the wicked, used to show that hell is not the outcome he is working toward.
 * **Matthew 10:28 (ESV).** Jesus on destroying soul and body in hell; used for the traditional and conditionalist readings alike.
 * **Matthew 23:37 (ESV).** Jesus over Jerusalem, "you were not willing", used for the role of the human will.
@@ -195,16 +245,23 @@ If you are the one with the folded arms, I have a smaller request. Before you de
 * **Luke 23:43 (ESV).** The repentant criminal beside Jesus, cited to show that nobody can read another person's last moments from outside.
 * **John 3:17 to 18 (ESV).** Used to show that condemnation is the existing condition and Christ's coming is the interruption of it.
 * **John 5:40 (ESV).** Jesus' words to those who refuse to come to him for life.
+* **John 14:6 (KJV).** Christ as the way to the Father, in the closing invitation.
 * **Romans 1:18 to 20, 24, 26, 28 (ESV).** God has made himself known, people suppress the truth and are without excuse, and God "gave them up".
+* **Romans 3:23 (KJV).** All have sinned, used for the universal reach of rebellion.
+* **Romans 3:25 to 26 (KJV).** God shown to be both just and the justifier at the cross.
+* **Romans 5:10 (KJV).** God reconciling his enemies, used to answer the question about forgiveness.
 * **Romans 5:18 (ESV).** Cited as a text universalists rely on; named, not quoted.
 * **Romans 8:1 (ESV).** No condemnation for those in Christ, used in the Protestant reply on purgatory.
 * **Romans 6:23 (ESV).** The contrast of wages and gift, used for the justice of the debt and the freedom of the gift.
+* **Romans 12:19 (KJV).** Vengeance belongs to God, the ground given for our letting it go.
 * **1 Corinthians 3:15 (ESV).** The builder saved "as through fire", the text most often cited for purgatory.
 * **Colossians 1:20 (ESV).** Reconciliation of all things, named as a universalist text.
 * **Colossians 2:14 (ESV).** The cancelled record of debt nailed to the cross, used for justice satisfied.
 * **2 Thessalonians 1:9 (ESV).** "Eternal destruction", read in the traditional and conditionalist views.
+* **Hebrews 1:3 (KJV).** The Son upholding all things, used for the steadiness of creation.
 * **1 Timothy 2:3 to 4 (ESV).** God's desire that all be saved.
 * **Hebrews 10:14 (ESV).** The single offering that perfects those being sanctified, used in the Protestant reply on purgatory.
+* **Hebrews 13:8 (KJV).** The Son unchanging across time.
 * **2 Peter 3:9 (ESV).** God's wish that none perish, set out as the strongest text for the universalist case.
 * **1 John 4:16 (ESV).** God is love, the starting point for taking the question seriously.
 * **Revelation 20:10, 14 (ESV).** The lake of fire, the second death, and Death and Hades thrown into it; used in all three readings.
