@@ -35,3 +35,5 @@ Added from the owner's new draft: God's unchanging nature (Malachi 3:6, Hebrews 
 * The draft's man deciding to jump was recast as a reckless fall, so the image cannot be read as suicide.
 * The answer on why God asks us to forgive (Romans 5:10, Romans 12:19) goes beyond the draft, which raised the question without answering it directly. Confirm it says what you mean.
 * New quotations are KJV. Malachi 3:6, Romans 3:25 to 26 and Romans 5:10 were checked online; Romans 3:23, Romans 12:19, Hebrews 1:3, Hebrews 13:8 and John 14:6 are from memory.
+
+Restructured the same day for flow: sections reordered so each answers the question left by the one before, with new transitions. Quotations and references unchanged.

@@ -17,7 +17,7 @@ Now picture a second person. A lecture hall, or a WhatsApp group that has gone o
 
 The words are identical and the two people are not. One needs a hand on the shoulder and the other needs an argument, and a lazy answer fails both. So here is the objection at its strongest, in words the second person would happily sign. If God is good, he must be better than I am. I would never lock my own child out of the house for ever, however badly she behaved. If God will do what I would never do, then either he is less loving than I am, or hell is not what you say it is.
 
-That deserves a real reply, and a real reply takes time. It also means admitting, early, that believers who love the Bible do not all agree about what hell is. I will lay out the main positions in the form their own holders would accept, because the question is asked of all of us and nobody gets to answer it with a slogan.
+That deserves a real reply, and a real reply takes time. It also means admitting, early, that believers who love the Bible do not all agree about what hell is. So we will go slowly, one question leading to the next, and the first is hiding inside a single word of the objection: love.
 
 ## What the Word Love Has to Carry
 
@@ -41,9 +41,11 @@ And the Bible is clear that God himself does not enjoy the subject. Through the 
 
 Paul says the same of God's desire in a letter to Timothy, that he "desires all people to be saved and to come to the knowledge of the truth" (1 Timothy 2:3 to 4, ESV). Whatever hell is, it is not the outcome God is working toward. Any account of it that makes him eager is wrong before it begins.
 
+So God does not want anyone lost. Why, then, doesn't he simply decide that nobody will be? To answer that we have to ask what sort of God we are talking about.
+
 ## The God Who Does Not Shift
 
-Before we ask what God does with sinners, we had better ask who he is, because most quarrels about hell are quarrels about that. God is more than a very powerful being who happens to have made the universe and now has opinions about it. Truth, holiness, justice and love aren't garments he puts on in the morning and takes off when the mood changes. They are what he is.
+Most quarrels about hell are really quarrels about who God is. He is more than a very powerful being who happens to have made the universe and now has opinions about it. Truth, holiness, justice and love aren't garments he puts on in the morning and takes off when the mood changes. They are what he is.
 
 > *"For I am the LORD, I change not; therefore ye sons of Jacob are not consumed."*
 > — Malachi 3:6 (KJV)
@@ -52,27 +54,70 @@ Notice where that sentence lands. We might expect God's refusal to change to be 
 
 We live by this kind of steadiness without thinking about it. The mango drops today for the same reason it dropped in your grandfather's compound. Gravity doesn't excuse some people and catch others. If the forces that hold matter together began to change their minds on alternate days, nobody would be around to complain. Hebrews describes the Son as "upholding all things by the word of his power" (Hebrews 1:3, KJV), so the world did not merely start with him. It carries on because he does.
 
-The same God has given the world a moral order, and his commands about truth and justice come out of his own character. They aren't house rules invented to spoil our fun. I would not push the comparison with gravity too far. Gravity can't pity anyone and has never forgiven a soul, while God does both. But neither of them can be talked into pretending.
+The same God has given the world a moral order, and his commands about truth and justice come out of his own character. They aren't house rules invented to spoil our fun. I would not push the comparison with gravity too far. Gravity can't pity anyone and has never forgiven a soul, while God does both. But neither of them can be talked into pretending. So when we go against him, we have run into something that will not quietly become something else to suit us. The Bible has a short name for going against him.
 
 ## Sin Is More Than a Mistake
 
-That changes what we mean by sin. We like the word "mistake", which is what you make with a phone number. Sin in the Bible is rebellion: a creature setting itself against the authority and the goodness of the one who made it and keeps it breathing. Paul leaves nobody outside.
+We like the word "mistake", which is what you make with a phone number. Sin in the Bible is rebellion: a creature setting itself against the authority and the goodness of the one who made it and keeps it breathing. Paul leaves nobody outside.
 
 > *"For all have sinned, and come short of the glory of God."*
 > — Romans 3:23 (KJV)
 
-Picture a man working on the roof of a twenty-storey block who unclips his harness and strolls along the edge because the strap was limiting his freedom. If he slips, gravity has not turned wicked. It hasn't even changed. He set himself against the way things are, and the way things are did not move out of his path. Rebellion against God is like that, with one large difference: we are dealing with a person, who warns us, grieves over us and, as we shall see, comes after us.
+Picture a man working on the roof of a twenty-storey block who unclips his harness and strolls along the edge because the strap was limiting his freedom. If he slips, gravity has not turned wicked. It hasn't even changed. He set himself against the way things are, and the way things are did not move out of his path. Rebellion against God is like that, with one large difference: we are dealing with a person, who warns us, grieves over us and comes after us.
+
+Hold on to the man on the roof, because we'll need him again. But a person, unlike gravity, can pardon. So the next question comes almost by itself.
+
+## Why God Cannot Simply Overlook It
+
+If God is a person and he loves us, why can't he just let it go? Imagine a judge whose own son has done something terrible, and the family of the victim is sitting in the second row. The judge loves the boy, so he declares him innocent and goes home for lunch. We would not call that love winning. We would call it the worst day that court ever had. Now imagine a different judge, so devoted to punishment that there is no room in him for mercy, or for any way back. Nobody wants to stand before that one either. God is neither of these men. He won't say that evil did not happen, and he takes no delight in destroying the person who did it.
+
+> *"For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."*
+> — Romans 6:23 (ESV)
+
+Wages are what you have earned. A gift is what someone else chooses to give, and we'll come to the gift in a moment. On the wages, a Nigerian reader may find the point easier than the Western secular one does. In our experience a wrong is never private. It is a rupture in a family or a community, and the elders do not simply declare that it never happened. They call a meeting. They ask what is owed and to whom. A village that shrugs at a killing has not become merciful, only unsafe. We know in our bones that the butcher and the saint cannot be treated alike, and that when the courts and the police fail us, as they too often do, we do not conclude that justice is a mistake. We conclude that there is not enough of it.
+
+That leaves us in a hard place. Justice says the debt must be answered, love says the debtor must not be lost, and we cannot pay.
+
+## The Net Beneath the Fall
+
+Go back to the man on the roof. Suppose that before he ever stepped to the edge, someone had rigged a strong net below. The net does not abolish gravity, and it doesn't mean the drop was imaginary. Its whole value lies in the drop being real. That is something like what God has done in Jesus Christ. He did not repeal his righteousness in order to save us. He made a way of rescue that honours it.
+
+The picture is too small in one place. A net costs a little rope, and this rescue cost the Son. Paul tells us what was done there.
+
+God set Christ forth, Paul writes, to declare his righteousness, "that he might be just, and the justifier of him which believeth in Jesus" (Romans 3:25 to 26, KJV). Both halves matter. He remains just, and he declares the guilty person righteous.
+
+> *"By canceling the record of debt that stood against us with its legal demands. This he set aside, nailing it to the cross."*
+> — Colossians 2:14 (ESV)
+
+The record existed. Paul does not pretend that nothing was owed. What the cross accomplished, as Christians have long confessed, was the full satisfaction of justice, by the one person who could afford it. A payment made for you, though, can still be refused. You can walk past the creditor's office every day insisting you owe nothing, and the account will go on standing as it did. Faith is the plain business of receiving what has been paid. Hell, in this picture, is a tragedy and not a triumph, and the tragedy is that the refusal was real and the alternative was on the table all along.
+
+So at the cross sin was shown to be as serious as God had always said it was, and his love was shown to be greater than anyone had dared to hope. A rescue like that was made for enemies, which raises a sharp objection.
+
+## Why God Tells Us to Forgive
+
+God tells us to forgive the people who wrong us, to love our enemies and pray for them. Why, then, does he send his own enemies to hell? Is there one rule for us and another for him?
+
+Look first at what he has done with his enemies. Paul counts all of us among those enemies.
+
+> *"For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life."*
+> — Romans 5:10 (KJV)
+
+God did not wait for us to become pleasant. He moved first, at his own expense, which is more than he has ever asked of us. But forgiveness offered and forgiveness received are two different things, as anyone knows who has tried to make peace with a relative who insists there was never any quarrel. You may lay down your anger completely and still be unable to share a table with a man who will not come to it.
+
+And when God tells us to leave off revenge, he gives a reason: "Vengeance is mine; I will repay, saith the Lord" (Romans 12:19, KJV). We are to let it go because judging belongs to someone who sees the whole matter, which we never do. That command does not say the wrong will never be weighed. It says we are the wrong people to weigh it. A woman who has been badly hurt can stop plotting and leave the verdict with God, and nobody should tell her that doing so means it did not matter.
+
+Still, that leaves the man who will not come to the table. If pardon has been paid for and offered, how does anyone end up outside it?
 
 ## Who Does the Sending
 
-Look again at the verb in the question. When you send a child to the shop for groundnuts, you are the one acting and the child is the one acted upon. A letter has no say in whether it reaches Lagos. If hell works like that, with God choosing names and posting people to it, the outrage is justified, and I would share it.
+The answer turns on the verb in our first question, the word "send". When you send a child to the shop for groundnuts, you are the one acting and the child is the one acted upon. A letter has no say in whether it reaches Lagos. If hell works like that, with God choosing names and posting people to it, the outrage is justified, and I would share it.
 
 John's Gospel describes something else.
 
 > *"For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him. Whoever believes in him is not condemned, but whoever does not believe is condemned already, because he has not believed in the name of the only Son of God."*
 > — John 3:17 to 18 (ESV)
 
-The word that matters is "already". The picture is of people already moving in a direction, and of someone stepping into the road to stop them. God does not post anyone to hell. He builds a road in the other direction, at a cost the Bible keeps calling his own Son, and lights it. That isn't a semantic quibble. If the question is rephrased as why some people go to hell although God is love, the Bible has a direct answer, and the answer is about what people do with what they are given.
+The word that matters is "already". The picture is of people already moving in a direction, and of someone stepping into the road to stop them. God does not post anyone to hell. Think of the man on the roof again. Suppose he is told about the net, looks down at it, takes it as an insult to his skill, and moves round to the side of the building where nothing hangs. His low opinion of nets does nothing to the height. The offer is real and so is the drop.
 
 Jesus says this about his own city, and he says it with something that sounds a lot like grief.
 
@@ -92,9 +137,19 @@ Then he describes what wrath looks like, and the verb is the surprise. Three tim
 
 Is it fair to say that of everyone who does not believe? Of course not. Plenty of people have left the faith because of what a church did to them, or because nobody gave them an honest answer in the one year they were asking. But some unbelief is a decision before it is a conclusion. The atheist philosopher Thomas Nagel, of New York University, said so about himself in *The Last Word*. "I want atheism to be true", he wrote, and he went on, "It isn't just that I don't believe in God and, naturally, hope that I'm right in my belief. It's that I hope there is no God! I don't want there to be a God; I don't want the universe to be like that." He also called it a "cosmic authority problem", and said he suspected he was not alone. That is a man telling the truth about his motives, and I respect him for it. It also shows that wanting God out of the room can be a real reason, not just the result of an argument.
 
+## Freedom and the Locked Door
+
+Why would God allow a refusal to stand? Because he gave us the freedom to answer him, and that was no design flaw. Without it there is no real love. A coerced love is compliance. It is the smile of a hostage. If God forced every human being to love him, he would have a very large congregation of prisoners singing with their arms behind their backs, and that is not what Scripture describes from Eden to the New Jerusalem.
+
+C. S. Lewis built the picture most carefully. In *The Problem of Pain* he wrote, "The doors of Hell are locked on the inside." In *The Great Divorce*, a dream vision, the dead of a grey town take a bus ride to the edge of heaven and are offered the chance to stay. The character of George MacDonald, who guides the narrator, says what you read at the top of this page: "All that are in Hell, choose it." A little later he adds that without that choice there could be no hell. The book is a dream, and Lewis does not offer it as a map of the afterlife. Tim Keller, in *The Reason for God*, draws the same line from the Christian tradition and sets it out as a life turned in on itself, carried on and on. As I read him, his point is that God does not invent a new punishment to drop on that person at the end. He lets the life reach its destination.
+
+I find that picture true to much of what I have seen of human nature, and I think it matches Romans 1, where God hands people over to what they want. The people in Lewis's grey town are not tortured. They are not able to bear what the light asks of them.
+
+Honesty requires a warning, though. "Choice" is a big word to use of someone who was damaged as a child, or lied to by a preacher, or who died at nineteen before he had really thought about any of it. Someone who says "he chose it" at a burial has gone beyond what Scripture lets us say. Lewis's account fits those who have set their faces against God. It does not tell us who those people are. The doctrine says that the damned choose it. It does not give anyone a list. Nor does it tell us what finally becomes of those who refuse. On that, believers who love the Bible part company, and before we hear them we need to hear the Bible's own words.
+
 ## The Words the Bible Actually Uses
 
-Before we get to the positions, a plain look at the vocabulary, because the English word "hell" is doing more work than the original languages ever gave it.
+Start with the vocabulary, because the English word "hell" is doing more work than the original languages ever gave it.
 
 The Old Testament speaks of Sheol, the place of the dead, where good and bad alike are gathered. The Greek of the New Testament has several words. Hades is the Greek counterpart, the realm of the dead, and in Revelation 20 it is not the final destination at all, because "Death and Hades were thrown into the lake of fire" (Revelation 20:14, ESV). Tartarus appears once, in 2 Peter 2:4, of fallen angels held for judgement. And then there is Gehenna, the word behind almost every warning that people remember.
 
@@ -102,11 +157,11 @@ Gehenna is the Greek form of the Hebrew for the Valley of Hinnom, a ravine south
 
 So a good deal of the popular picture, the red devil with a pitchfork, comes from Dante and Milton and medieval art, and not from any verse. That does not make the verses gentle. Look at what Jesus actually says, since nobody in the Bible speaks of this more often. He warns of "the eternal fire prepared for the devil and his angels" (Matthew 25:41, ESV). He says to fear the One "who can destroy both soul and body in hell" (Matthew 10:28, ESV). In Mark 9 he speaks of hell "where their worm does not die and the fire is not quenched" (Mark 9:48, ESV), borrowing the last lines of Isaiah. In Luke 16 he tells of a rich man in torment in Hades, with a great chasm fixed between him and the poor man he had ignored (Luke 16:26).
 
-Two words deserve a closer look, because the debate turns on them. The first is *aionios*, usually translated "eternal" and related to the Greek word for an age. Conditionalists and universalists note that it can mean "of the age to come", belonging to the new era, without necessarily meaning endless. Defenders of the traditional view reply that the same word is used of life and of punishment in a single sentence, and that it is used of God himself in Romans 16:26. The second is *kolasis*, translated "punishment" in Matthew 25:46. Some scholars point out that the Greeks sometimes used it of correction, as against *timoria*, which meant punishment as vengeance. Others reply that the New Testament does not keep the distinction so tidily. I mention both without settling them, because anyone who says the vocabulary is simple has not looked at it.
+Two words deserve a closer look, because the debate turns on them. The first is *aionios*, usually translated "eternal" and related to the Greek word for an age. Conditionalists and universalists note that it can mean "of the age to come", belonging to the new era, without necessarily meaning endless. Defenders of the traditional view reply that the same word is used of life and of punishment in a single sentence, and that it is used of God himself in Romans 16:26. The second is *kolasis*, translated "punishment" in Matthew 25:46. Some scholars point out that the Greeks sometimes used it of correction, as against *timoria*, which meant punishment as vengeance. Others reply that the New Testament does not keep the distinction so tidily. I mention both without settling them, because anyone who says the vocabulary is simple has not looked at it. Those two words are where the main positions begin to divide.
 
 ## The Traditional View at Its Strongest
 
-Now to the positions themselves. The first, and the oldest and most widely held, is that hell is endless conscious punishment. Its strongest text is a single sentence of Jesus.
+The first, and the oldest and most widely held, is that hell is endless conscious punishment. Its strongest text is a single sentence of Jesus.
 
 > *"And these will go away into eternal punishment, but the righteous into eternal life."*
 > — Matthew 25:46 (ESV)
@@ -115,13 +170,13 @@ The same Greek word, "eternal", is used for both halves. If the life lasts for e
 
 Its holders don't say it with relish. They say it because they cannot read Jesus any other way, and because they believe that sin is the rejection of a Being of infinite worth, so that its weight is not measured only by the minutes it took to commit. The strongest form of the argument adds something that gets less attention. It is that people in hell are creatures who still refuse God, and so the offence has not stopped. The punishment is not out of proportion to a finite life, because the refusal is not finished.
 
-Its difficulty is the one the young woman at the gate feels in her stomach. How can endless suffering be the right answer to a finite life? The traditional view has a reply, which I find serious but not painless, and I will come back to it.
+Its difficulty is the one the young woman at the gate feels in her stomach. How can endless suffering be the right answer to a finite life? The reply, that the refusal goes on and so does its consequence, fits the locked door we looked at earlier. I find it serious but not painless, and so do some believers who have answered differently.
 
 ## Why Some Believers Hold Conditional Immortality
 
 The second view is conditional immortality, sometimes called annihilationism, though its supporters dislike that word because it sounds as if God were swatting something. They hold that human beings are not naturally immortal, that eternal life is a gift in Christ, and that those who finally refuse him are destroyed. Their case rests on how often Scripture speaks of destruction, death and perishing for the lost. Jesus says to fear the one who can "destroy both soul and body in hell" (Matthew 10:28, ESV). Paul speaks of "eternal destruction" (2 Thessalonians 1:9, ESV). Revelation calls the lake of fire "the second death" (Revelation 20:14, ESV), and conditionalists ask a plain question. Would a second death be endless life in torment?
 
-The American author Edward Fudge made the case at book length in *The Fire That Consumes*, first published in 1982 with a foreword by F. F. Bruce. John Stott, the Anglican leader and one of the most respected evangelical voices of the last century, said in a 1988 dialogue with David Edwards that "emotionally, I find the concept intolerable", and that he held the alternative "tentatively". The same Evangelical Alliance report that defends the traditional view calls conditionalism "a significant minority evangelical view". Its holders are not dodging Scripture. They are reading it hard, and I would be uneasy with anyone who wrote them out of the family. The traditional reply is that texts such as Matthew 25:46 and Revelation 20:10 describe conscious experience that does not end, and that "destruction" in the Bible often means ruin of a life rather than ceasing to exist. That reply is not frivolous either. This is an argument inside the household, between people who accept the same Bible and the same Christ.
+The American author Edward Fudge made the case at book length in *The Fire That Consumes*, first published in 1982 with a foreword by F. F. Bruce. John Stott, the Anglican leader and one of the most respected evangelical voices of the last century, said in a 1988 dialogue with David Edwards that "emotionally, I find the concept intolerable", and that he held the alternative "tentatively". The same Evangelical Alliance report that defends the traditional view calls conditionalism "a significant minority evangelical view". Its holders are not dodging Scripture. They are reading it hard, and I would be uneasy with anyone who wrote them out of the family. The traditional reply is that texts such as Matthew 25:46 and Revelation 20:10 describe conscious experience that does not end, and that "destruction" in the Bible often means ruin of a life rather than ceasing to exist. That reply is not frivolous either. This is an argument inside the household, between people who accept the same Bible and the same Christ. And some in that household go further still.
 
 ## The Hope That All Will Be Saved
 
@@ -136,74 +191,21 @@ Add Romans 5:18, where Paul sets the "one act of righteousness" against the "one
 
 Augustine had an answer, and it was blunt. In *The City of God* he says that the Church has rightly condemned Origen for teaching that even the devil and his angels would be released after long suffering. The condemnation itself is a more tangled story than people usually say. A synod under the Emperor Justinian around the middle of the sixth century condemned Origen's teaching on a final restoration, and the fifteen anathemas long attributed to the Council of Constantinople in 553 are now generally thought not to have been part of that council's formal acts. And Gregory of Nyssa, though honoured as a saint in the East, was never given the same treatment, and Orthodox writers differ over how far he meant his words. So the history is not a simple verdict. It is an argument that the Church conducted at length and mostly decided against.
 
-My own difficulty is simpler. I cannot make it fit the warnings of Jesus himself, who spoke of judgement in some of the plainest words in the Bible, and I cannot make his urgency fit a story in which everyone gets there in the end. I do think universalism has one thing right that many of us forget, which is that God wants all to be saved and will not stop wanting it. We may hope for as many as possible. We may not announce that none will be lost.
+My own difficulty is simpler. I cannot make it fit the warnings of Jesus himself, who spoke of judgement in some of the plainest words in the Bible, and I cannot make his urgency fit a story in which everyone gets there in the end. I do think universalism has one thing right that many of us forget, which is that God wants all to be saved and will not stop wanting it. We may hope for as many as possible. We may not announce that none will be lost. But if some who die trusting Christ are still far from perfect, what happens to them? That is a different question, and it is the one purgatory tries to answer.
 
 ## What Purgatory Claims and What It Does Not
 
-The fourth teaching is often mistaken for a fourth kind of hell, and it is not one. Catholic doctrine on purgatory concerns believers who die in God's grace and friendship but still imperfectly purified. It holds that they are assured of salvation and go through a final cleansing before heaven. The Catechism is careful about this, and keeps the two apart. It teaches that "We cannot be united with God unless we freely choose to love him" (Catechism of the Catholic Church, 1033), and it describes hell as a state of definitive exclusion that a person brings on himself by dying in unrepented mortal sin. It states plainly that the Church "affirms the existence of hell and its eternity" (1035). It also says that "God predestines no one to go to hell", because a willing turning away and persistence in it are required (1037).
+People often take purgatory for a milder kind of hell, and it is nothing of the sort. Catholic doctrine on purgatory concerns believers who die in God's grace and friendship but still imperfectly purified. It holds that they are assured of salvation and go through a final cleansing before heaven. The Catechism is careful about this, and keeps the two apart. It teaches that "We cannot be united with God unless we freely choose to love him" (Catechism of the Catholic Church, 1033), and it describes hell as a state of definitive exclusion that a person brings on himself by dying in unrepented mortal sin. It states plainly that the Church "affirms the existence of hell and its eternity" (1035). It also says that "God predestines no one to go to hell", because a willing turning away and persistence in it are required (1037).
 
-John Paul II, speaking at a general audience on 28 July 1999, said that hell is "not a punishment imposed externally by God but a development of premises already set by people in this life". That sentence is worth putting beside the earlier one from Lewis, because it comes from a pope and not from an Anglican author. Both lines agree about where the weight falls. He added that the Bible's images of hell are "symbolical language" which "must be correctly interpreted", and that they describe the emptiness of life without God. That is a restrained reading, and it is held by many Protestants as well.
+John Paul II, speaking at a general audience on 28 July 1999, said that hell is "not a punishment imposed externally by God but a development of premises already set by people in this life". That sentence is worth putting beside the line from Lewis, because it comes from a pope and not from an Anglican author. Both lines agree about where the weight falls. He added that the Bible's images of hell are "symbolical language" which "must be correctly interpreted", and that they describe the emptiness of life without God. That is a restrained reading, and it is held by many Protestants as well.
 
 Catholics point to texts such as 1 Corinthians 3:15, in which a builder whose work is burned "will suffer loss, though he himself will be saved, but only as through fire". Most Protestants read the passage as being about the testing of a believer's work and not about a place of purification after death, and they add that Romans 8:1 says there is "no condemnation for those who are in Christ Jesus", and that the writer to the Hebrews speaks of a single offering that has "perfected for all time those who are being sanctified" (Hebrews 10:14). They also note that Catholic support for the doctrine leans on 2 Maccabees, a book Protestants do not count as Scripture. I think the Protestant reading is the better one. But notice what the disagreement is about. It is about how God completes the saved. It is not about whether hell is real.
 
-The Eastern tradition adds something worth hearing. Orthodox writers in the line of Isaac of Nineveh, a Syriac bishop of the seventh century, speak of hell as the experience of God's love by those who have refused to be loved. Isaac is quoted as saying that "those who are punished in Gehenna are scourged by the scourges of love". I could not trace the line to a particular homily, so I give it as the tradition reports it. The idea is that there is one fire, which is God himself, and that it warms those who want him and tortures those who do not. It is an arresting image and I think it is close to Lewis. It doesn't make hell any milder. It makes it more terrible, and it makes it entirely personal.
-
-## Justice and a Debt Already Paid
-
-Across all these views, the Bible's answer begins with the seriousness of the debt. Paul writes it flatly.
-
-> *"For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord."*
-> — Romans 6:23 (ESV)
-
-Wages are earned, and a gift is given. A Nigerian reader may find the point easier than the Western secular one does. In our experience a wrong is never private. It is a rupture in a family or a community, and the elders do not simply declare that it never happened. They call a meeting. They ask what is owed and to whom. A village that shrugs at a killing has not become merciful, only unsafe. We know in our bones that the butcher and the saint cannot be treated alike, and that when the courts and the police fail us, as they too often do, we do not conclude that justice is a mistake. We conclude that there is not enough of it.
-
-Then why can't God simply overlook it? Imagine a judge whose own son has done something terrible, and the family of the victim is sitting in the second row. The judge loves the boy, so he declares him innocent and goes home for lunch. We would not call that love winning. We would call it the worst day that court ever had. Now imagine a different judge, so devoted to punishment that there is no room in him for mercy, or for any way back. Nobody wants to stand before that one either. God is neither of these men. He won't say that evil did not happen, and he takes no delight in destroying the person who did it.
-
-The Christian claim is that the cross is where the debt was paid by someone else. Paul puts the image in a courtroom.
-
-> *"By canceling the record of debt that stood against us with its legal demands. This he set aside, nailing it to the cross."*
-> — Colossians 2:14 (ESV)
-
-Romans 3 says why it had to be a cross and could not be a wave of the hand. God set Christ forth, Paul writes, to declare his righteousness, "that he might be just, and the justifier of him which believeth in Jesus" (Romans 3:25 to 26, KJV). Both halves matter. He remains just, and he declares the guilty person righteous.
-
-The record existed. Paul does not pretend that nothing was owed. What the cross accomplished was the full satisfaction of justice, by the one person who could afford it. A payment made for you, though, can still be refused. You can walk past the creditor's office every day insisting you owe nothing, and the account will go on standing as it did. Faith is the plain business of receiving what has been paid. Hell, in this picture, is a tragedy and not a triumph, and the tragedy is that the refusal was real and the alternative was on the table all along.
-
-I should say honestly that this explains the shape of the thing better than it settles every case. It speaks to those who knew about the payment and declined. It says very little about those who never heard of it, and I will come to them.
-
-## The Net Beneath the Fall
-
-Go back to the man on the roof. Suppose that before he ever stepped to the edge, someone had rigged a strong net below. The net does not abolish gravity, and it doesn't mean the drop was imaginary. Its whole value lies in the drop being real. That is something like what God has done in Jesus Christ. He did not repeal his righteousness in order to save us. He made a way of rescue that honours it.
-
-The picture is too small in one place. A net costs a little rope, and this rescue cost the Son. At the cross sin was shown to be as serious as God had always said it was, and his love was shown to be greater than anyone had dared to hope.
-
-Now suppose the man is told about the net, looks down at it, takes it as an insult to his skill, and moves round to the side of the building where nothing hangs. His low opinion of nets does nothing to the height. John says that whoever believes in the Son should not perish, and in the same breath that whoever does not believe is condemned already. The offer is real and so is the drop.
-
-## Why God Tells Us to Forgive
-
-Somebody will push back here, and the push is a good one. God tells us to forgive the people who wrong us, to love our enemies and pray for them. Why, then, does he send his own enemies to hell? Is there one rule for us and another for him?
-
-Look first at what he has done with his enemies. Paul counts us among them.
-
-> *"For if, when we were enemies, we were reconciled to God by the death of his Son, much more, being reconciled, we shall be saved by his life."*
-> — Romans 5:10 (KJV)
-
-He did not wait for them to become pleasant. He moved first, at his own expense, which is more than he has ever asked of us. But forgiveness offered and forgiveness received are two different things, as anyone knows who has tried to make peace with a relative who insists there was never any quarrel. You may lay down your anger completely and still be unable to share a table with a man who will not come to it.
-
-And when God tells us to leave off revenge, he gives a reason: "Vengeance is mine; I will repay, saith the Lord" (Romans 12:19, KJV). We are to let it go because judging belongs to someone who sees the whole matter, which we never do. That command does not say the wrong will never be weighed. It says we are the wrong people to weigh it. A woman who has been badly hurt can stop plotting and leave the verdict with God, and nobody should tell her that doing so means it did not matter.
-
-## Freedom and the Locked Door
-
-The last piece of the argument belongs to freedom. God gave us the freedom to choose how we respond to him, and it was no design flaw. Without it there is no real love. A coerced love is compliance. It is the smile of a hostage. If God forced every human being to love him, he would have a very large congregation of prisoners singing with their arms behind their backs, and that is not what Scripture describes from Eden to the New Jerusalem.
-
-C. S. Lewis built the picture most carefully. In *The Problem of Pain* he wrote, "The doors of Hell are locked on the inside." In *The Great Divorce*, a dream vision, the dead of a grey town take a bus ride to the edge of heaven and are offered the chance to stay. The character of George MacDonald, who guides the narrator, says what you read at the top of this page: "All that are in Hell, choose it." A little later he adds that without that choice there could be no hell. The book is a dream, and Lewis does not offer it as a map of the afterlife. Tim Keller, in *The Reason for God*, draws the same line from the Christian tradition and sets it out as a life turned in on itself, carried on and on. As I read him, his point is that God does not invent a new punishment to drop on that person at the end. He lets the life reach its destination.
-
-I find that picture true to much of what I have seen of human nature, and I think it matches Romans 1, where God hands people over to what they want. It also fits the traditional position better than people expect. The people in Lewis's grey town are not tortured. They are not able to bear what the light asks of them. And it echoes the old defence of the traditional view, that the refusal goes on and so does its consequence.
-
-Honesty requires a warning, though. "Choice" is a big word to use of someone who was damaged as a child, or lied to by a preacher, or who died at nineteen before he had really thought about any of it. Someone who says "he chose it" at a burial has gone beyond what Scripture lets us say. Lewis's account fits those who have set their faces against God. It does not tell us who those people are. The doctrine says that the damned choose it. It does not give anyone a list.
+The Eastern tradition brings us back from the saved to the lost, with something worth hearing. Orthodox writers in the line of Isaac of Nineveh, a Syriac bishop of the seventh century, speak of hell as the experience of God's love by those who have refused to be loved. Isaac is quoted as saying that "those who are punished in Gehenna are scourged by the scourges of love". I could not trace the line to a particular homily, so I give it as the tradition reports it. The idea is that there is one fire, which is God himself, and that it warms those who want him and tortures those who do not. It is an arresting image and I think it is close to Lewis. It doesn't make hell any milder. It makes it more terrible, and it makes it entirely personal.
 
 ## What I Cannot Tell You About the Dead
 
-I don't know where that man in the compound went. Neither does his cousin, and neither does anyone who stands up at the thanksgiving service and tells the family what they hope to hear. A person's last hours are known to God and almost never to us. The thief beside Jesus asked only to be remembered, and was told, "Today you will be with me in paradise" (Luke 23:43, ESV). I'm not offering that as a rule to build on. I mention it because nobody is in a position to read a stranger's final moments from the outside.
+You can hold any of these views and still not know the answer to the young woman's question. I don't know where that man in the compound went. Neither does his cousin, and neither does anyone who stands up at the thanksgiving service and tells the family what they hope to hear. A person's last hours are known to God and almost never to us. The thief beside Jesus asked only to be remembered, and was told, "Today you will be with me in paradise" (Luke 23:43, ESV). I'm not offering that as a rule to build on. I mention it because nobody is in a position to read a stranger's final moments from the outside.
 
 The opposite mistake is just as quick. It is the preacher who announces a verdict on a man he barely knew, as though he sat on the bench. Scripture doesn't give us that seat.
 
